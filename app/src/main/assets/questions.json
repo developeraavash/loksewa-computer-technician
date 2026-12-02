@@ -6623,5 +6623,3695 @@
     "correctIndex": 1,
     "explanation": "With no other packets ahead in the router buffer, packet P experiences zero queuing delay.",
     "sourceUrl": "https://www.sanfoundry.com/computer-networks-mcqs-network-attacks/"
+  },
+  {
+    "id": "SF_W4_001",
+    "unitId": "U7",
+    "subtopicCode": "7.1 Application Software",
+    "question": "The software designed to perform a specific task:",
+    "options": [
+      "Synchronous Software",
+      "Package Software",
+      "Application Software",
+      "System Software"
+    ],
+    "correctIndex": 2,
+    "explanation": "Application software consists of programs built to perform specific user-oriented tasks rather than managing hardware.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-application-softwares/"
+  },
+  {
+    "id": "SF_W4_002",
+    "unitId": "U7",
+    "subtopicCode": "7.1 Application Software",
+    "question": "Developing software __________ means a major commitment of time, money and resources.",
+    "options": [
+      "In-house",
+      "In-sync",
+      "On-date",
+      "On-duration"
+    ],
+    "correctIndex": 0,
+    "explanation": "Developing custom software in-house requires an organization to invest significant internal time, budget, and engineering resources.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-application-softwares/"
+  },
+  {
+    "id": "SF_W4_003",
+    "unitId": "U7",
+    "subtopicCode": "7.1 Application Software",
+    "question": "Which of the following is not a way of acquiring software?",
+    "options": [
+      "Buying pre-written software",
+      "Ordering customized software",
+      "Downloading public-domain Software",
+      "Duplicating the software"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unauthorized duplication of software is piracy rather than a legitimate software acquisition method.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-application-softwares/"
+  },
+  {
+    "id": "SF_W4_004",
+    "unitId": "U7",
+    "subtopicCode": "7.1 Application Software",
+    "question": "OSS stands for:",
+    "options": [
+      "Open System Service",
+      "Open Source Software",
+      "Open System Software",
+      "Open Synchronized Software"
+    ],
+    "correctIndex": 1,
+    "explanation": "OSS stands for Open Source Software, whose source code is publicly available to view, modify, and distribute.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-application-softwares/"
+  },
+  {
+    "id": "SF_W4_005",
+    "unitId": "U7",
+    "subtopicCode": "7.1 Application Software",
+    "question": "Public domain software is usually:",
+    "options": [
+      "System supported",
+      "Source supported",
+      "Community supported",
+      "Programmer supported"
+    ],
+    "correctIndex": 2,
+    "explanation": "Public domain software has no copyright restrictions and is typically maintained and supported by the user community.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-application-softwares/"
+  },
+  {
+    "id": "SF_W4_006",
+    "unitId": "U7",
+    "subtopicCode": "7.1 Application Software",
+    "question": "Set of programs which consist of full documentation.",
+    "options": [
+      "Software Package",
+      "System Software",
+      "Utility Software",
+      "File package"
+    ],
+    "correctIndex": 0,
+    "explanation": "A software package bundles executable programs together with complete user and technical documentation.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-application-softwares/"
+  },
+  {
+    "id": "SF_W4_007",
+    "unitId": "U7",
+    "subtopicCode": "7.1 Application Software",
+    "question": "Interpreter is used as a translator for __________",
+    "options": [
+      "Low level language",
+      "High Level Language",
+      "COBOL",
+      "C"
+    ],
+    "correctIndex": 1,
+    "explanation": "An interpreter translates and executes high-level language statements line by line at runtime.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-application-softwares/"
+  },
+  {
+    "id": "SF_W4_008",
+    "unitId": "U7",
+    "subtopicCode": "7.1 Application Software",
+    "question": "What do you call a specific instruction designed to do a task?",
+    "options": [
+      "Command",
+      "Process",
+      "Task",
+      "Instruction"
+    ],
+    "correctIndex": 0,
+    "explanation": "A command is a specific user-issued directive telling a program or operating system to perform an action.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-application-softwares/"
+  },
+  {
+    "id": "SF_W4_009",
+    "unitId": "U7",
+    "subtopicCode": "7.1 Application Software",
+    "question": "They normally interact with the system via user interface provided by the application software.",
+    "options": [
+      "Programmers",
+      "Developers",
+      "Users",
+      "Testers"
+    ],
+    "correctIndex": 2,
+    "explanation": "End users interact with computer systems through the graphical or command-line user interface exposed by application software.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-application-softwares/"
+  },
+  {
+    "id": "SF_W4_010",
+    "unitId": "U7",
+    "subtopicCode": "7.2 Spreadsheet / Excel",
+    "question": "In a spreadsheet, letters are used to represent _____________",
+    "options": [
+      "Cells",
+      "Rows",
+      "Columns",
+      "Blocks"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spreadsheet applications label vertical columns with letters (A, B, C, ...) and horizontal rows with numbers.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-spreadsheet-package/"
+  },
+  {
+    "id": "SF_W4_011",
+    "unitId": "U7",
+    "subtopicCode": "7.2 Spreadsheet / Excel",
+    "question": "A numeric data analysis tool that allows us to create a computerized ledger.",
+    "options": [
+      "Word processing package",
+      "Spreadsheet package",
+      "Graphics package",
+      "Mathematical Package"
+    ],
+    "correctIndex": 1,
+    "explanation": "A spreadsheet package provides a grid of cells for numerical calculations, financial ledgers, and data analysis.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-spreadsheet-package/"
+  },
+  {
+    "id": "SF_W4_012",
+    "unitId": "U7",
+    "subtopicCode": "7.2 Spreadsheet / Excel",
+    "question": "Which of the following isn’t a part of a spreadsheet?",
+    "options": [
+      "row number",
+      "column number",
+      "column letter",
+      "cell address"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard spreadsheets use column letters rather than column numbers alongside row numbers to form cell addresses.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-spreadsheet-package/"
+  },
+  {
+    "id": "SF_W4_013",
+    "unitId": "U7",
+    "subtopicCode": "7.2 Spreadsheet / Excel",
+    "question": "Spreadsheets cannot:",
+    "options": [
+      "do calculations",
+      "create graphics",
+      "plot graphs",
+      "plot charts"
+    ],
+    "correctIndex": 1,
+    "explanation": "Spreadsheets perform calculations and plot charts or graphs, whereas general illustration and graphics creation belongs to graphics packages.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-spreadsheet-package/"
+  },
+  {
+    "id": "SF_W4_014",
+    "unitId": "U7",
+    "subtopicCode": "7.2 Spreadsheet / Excel",
+    "question": "______________ help us to see patterns.",
+    "options": [
+      "Spreadsheets",
+      "Calculations",
+      "Charts",
+      "Graphs"
+    ],
+    "correctIndex": 2,
+    "explanation": "Charts visually summarize tabular spreadsheet data so trends, comparisons, and patterns are easier to spot.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-spreadsheet-package/"
+  },
+  {
+    "id": "SF_W4_015",
+    "unitId": "U7",
+    "subtopicCode": "7.2 Spreadsheet / Excel",
+    "question": "An easier way to set up complicated calculations.",
+    "options": [
+      "Decimals",
+      "Fractions",
+      "Booleans",
+      "Functions"
+    ],
+    "correctIndex": 3,
+    "explanation": "Built-in functions encapsulate complex mathematical, statistical, or logical formulas into concise reusable expressions.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-spreadsheet-package/"
+  },
+  {
+    "id": "SF_W4_016",
+    "unitId": "U7",
+    "subtopicCode": "7.2 Spreadsheet / Excel",
+    "question": "The cell that is in use.",
+    "options": [
+      "Highlighted cell",
+      "Main cell",
+      "Active cell",
+      "Formula cell"
+    ],
+    "correctIndex": 2,
+    "explanation": "The currently selected cell ready to receive data or formulas in a spreadsheet is called the active cell.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-spreadsheet-package/"
+  },
+  {
+    "id": "SF_W4_017",
+    "unitId": "U7",
+    "subtopicCode": "7.2 Spreadsheet / Excel",
+    "question": "The placement of information within a cell at the left edge, right edge, or centered is :",
+    "options": [
+      "Indentation",
+      "Placement",
+      "Identification",
+      "Alignment"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cell alignment controls whether text or numbers sit at the left, center, or right edge of a spreadsheet cell.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-spreadsheet-package/"
+  },
+  {
+    "id": "SF_W4_018",
+    "unitId": "U7",
+    "subtopicCode": "7.2 Spreadsheet / Excel",
+    "question": "A change in the appearance of a value or label in a cell.",
+    "options": [
+      "Alteration",
+      "Format",
+      "Indentation",
+      "Design"
+    ],
+    "correctIndex": 1,
+    "explanation": "Formatting modifies visual presentation attributes such as font, number style, borders, or color without altering the underlying cell value.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-spreadsheet-package/"
+  },
+  {
+    "id": "SF_W4_019",
+    "unitId": "U7",
+    "subtopicCode": "7.3 Presentation & Graphics",
+    "question": "CAD stands for?",
+    "options": [
+      "Computer Aided Design",
+      "Calculation Aided Design",
+      "Computer Aided Draft",
+      "Calculation Aided Draft"
+    ],
+    "correctIndex": 0,
+    "explanation": "CAD stands for Computer Aided Design, software used to create precision 2D drawings and 3D engineering models.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-graphics-package/"
+  },
+  {
+    "id": "SF_W4_020",
+    "unitId": "U7",
+    "subtopicCode": "7.3 Presentation & Graphics",
+    "question": "Used to produce illustrations for reports or for generation of slides.",
+    "options": [
+      "Animation Graphics",
+      "Spreadsheet graphics",
+      "Graphics package",
+      "Presentation graphics"
+    ],
+    "correctIndex": 3,
+    "explanation": "Presentation graphics software is specifically designed to build visual slides, diagrams, and report illustrations.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-graphics-package/"
+  },
+  {
+    "id": "SF_W4_021",
+    "unitId": "U7",
+    "subtopicCode": "7.3 Presentation & Graphics",
+    "question": "A graphics method in which one object is transformed into another.",
+    "options": [
+      "animation",
+      "morphing",
+      "designing",
+      "graphics art"
+    ],
+    "correctIndex": 1,
+    "explanation": "Morphing smoothly interpolates shapes and textures to transform one visual object or image into another.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-graphics-package/"
+  },
+  {
+    "id": "SF_W4_022",
+    "unitId": "U7",
+    "subtopicCode": "7.3 Presentation & Graphics",
+    "question": "Producing graphical representations for scientific, engineering, and medical data sets.",
+    "options": [
+      "Scientific Analysation",
+      "Scientific Visualization",
+      "Plot analysation",
+      "Plot visualization"
+    ],
+    "correctIndex": 1,
+    "explanation": "Scientific visualization renders complex scientific, engineering, and medical datasets into interpretable 2D/3D graphics.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-graphics-package/"
+  },
+  {
+    "id": "SF_W4_023",
+    "unitId": "U7",
+    "subtopicCode": "7.3 Presentation & Graphics",
+    "question": "________________applies techniques to modify or interpret existing pictures such as photographs and TV scans.",
+    "options": [
+      "Scientific Analysation",
+      "Scientific Visualization",
+      "Image processing",
+      "Business visualization"
+    ],
+    "correctIndex": 2,
+    "explanation": "Image processing manipulates and analyzes existing raster images to enhance quality or extract information.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-graphics-package/"
+  },
+  {
+    "id": "SF_W4_024",
+    "unitId": "U7",
+    "subtopicCode": "7.3 Presentation & Graphics",
+    "question": "A simple technique of X-ray photography. It allows cross-sectional views of physiological systems to be displayed.",
+    "options": [
+      "Photography",
+      "Image processing",
+      "Visualization",
+      "Tomography"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tomography reconstructs cross-sectional 2D slices of internal structures from penetrating wave projections such as X-rays.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-graphics-package/"
+  },
+  {
+    "id": "SF_W4_025",
+    "unitId": "U7",
+    "subtopicCode": "7.3 Presentation & Graphics",
+    "question": "The major component of GUI.",
+    "options": [
+      "Icons",
+      "Links",
+      "Window Manager",
+      "Cells"
+    ],
+    "correctIndex": 2,
+    "explanation": "The window manager controls the placement, appearance, and focus of windows in a graphical user interface.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-graphics-package/"
+  },
+  {
+    "id": "SF_W4_026",
+    "unitId": "U7",
+    "subtopicCode": "7.3 Presentation & Graphics",
+    "question": "GKS stands for?",
+    "options": [
+      "General Kernel System",
+      "Graphics Kernel System",
+      "Graphics Kernel Software",
+      "General Kernel Software"
+    ],
+    "correctIndex": 1,
+    "explanation": "GKS stands for Graphical/Graphics Kernel System, the first ISO standard for low-level 2D computer graphics.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-graphics-package/"
+  },
+  {
+    "id": "SF_W4_027",
+    "unitId": "U7",
+    "subtopicCode": "7.3 Presentation & Graphics",
+    "question": "A set of libraries that provide programmatically access to some kind of graphics 2D functions.",
+    "options": [
+      "Graphics Package",
+      "Formatting Package",
+      "Animation Package",
+      "Design Package"
+    ],
+    "correctIndex": 0,
+    "explanation": "A graphics package exposes APIs and libraries for drawing primitives, transformations, and rendering 2D graphics.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-graphics-package/"
+  },
+  {
+    "id": "SF_W4_028",
+    "unitId": "U8",
+    "subtopicCode": "8.4 Array Operations",
+    "question": "Which of these best describes an array?",
+    "options": [
+      "A data structure that shows a hierarchical behavior",
+      "Container of objects of similar types",
+      "Arrays are immutable once initialised",
+      "Array is not a data structure"
+    ],
+    "correctIndex": 1,
+    "explanation": "An array stores a fixed-size contiguous collection of elements that share the same data type.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-array-array-operations/"
+  },
+  {
+    "id": "SF_W4_029",
+    "unitId": "U8",
+    "subtopicCode": "8.4 Array Operations",
+    "question": "How do you initialize an array in C?",
+    "options": [
+      "int arr[3] = (1,2,3);",
+      "int arr(3) = {1,2,3};",
+      "int arr[3] = {1,2,3};",
+      "int arr(3) = (1,2,3);"
+    ],
+    "correctIndex": 2,
+    "explanation": "C uses square brackets for array dimensions and curly braces for initializer lists, as in int arr[3] = {1,2,3};.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-array-array-operations/"
+  },
+  {
+    "id": "SF_W4_030",
+    "unitId": "U8",
+    "subtopicCode": "8.4 Array Operations",
+    "question": "How do you instantiate an array in Java?",
+    "options": [
+      "int arr[] = new int(3);",
+      "int arr[];",
+      "int arr[] = new int[3];",
+      "int arr() = new int(3);"
+    ],
+    "correctIndex": 2,
+    "explanation": "Java allocates an array object on the heap using the new keyword and square brackets for its length.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-array-array-operations/"
+  },
+  {
+    "id": "SF_W4_031",
+    "unitId": "U8",
+    "subtopicCode": "8.4 Array Operations",
+    "question": "Which of the following is the correct way to declare a multidimensional array in Java?",
+    "options": [
+      "int[] arr;",
+      "int arr[[]];",
+      "int[][]arr;",
+      "int[[]] arr;"
+    ],
+    "correctIndex": 2,
+    "explanation": "A 2D array in Java is declared with two separate pairs of square brackets, such as int[][] arr;.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-array-array-operations/"
+  },
+  {
+    "id": "SF_W4_032",
+    "unitId": "U8",
+    "subtopicCode": "8.4 Array Operations",
+    "question": "What is the output of the following Java code?\npublic class array\n{\n\tpublic static void main(String args[])\n\t{\n\t\tint []arr = {1,2,3,4,5};\n\t\tSystem.out.println(arr[2]);\n\t\tSystem.out.println(arr[4]);\n\t}\n}",
+    "options": [
+      "3 and 5",
+      "5 and 3",
+      "2 and 4",
+      "4 and 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because arrays are 0-indexed, arr[2] accesses the third element (3) and arr[4] accesses the fifth element (5).",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-array-array-operations/"
+  },
+  {
+    "id": "SF_W4_033",
+    "unitId": "U8",
+    "subtopicCode": "8.4 Array Operations",
+    "question": "What is the output of the following Java code?\npublic class array\n{\n\tpublic static void main(String args[])\n\t{\n\t\tint []arr = {1,2,3,4,5};\n\t\tSystem.out.println(arr[5]);\n\t}\n}",
+    "options": [
+      "4",
+      "5",
+      "ArrayIndexOutOfBoundsException",
+      "InavlidInputException"
+    ],
+    "correctIndex": 2,
+    "explanation": "A 5-element array has valid indices 0 through 4, so accessing index 5 throws ArrayIndexOutOfBoundsException.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-array-array-operations/"
+  },
+  {
+    "id": "SF_W4_034",
+    "unitId": "U8",
+    "subtopicCode": "8.4 Array Operations",
+    "question": "When does the ArrayIndexOutOfBoundsException occur?",
+    "options": [
+      "Compile-time",
+      "Run-time",
+      "Not an error",
+      "Not an exception at all"
+    ],
+    "correctIndex": 1,
+    "explanation": "Java checks array bounds dynamically during program execution, throwing ArrayIndexOutOfBoundsException at run-time.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-array-array-operations/"
+  },
+  {
+    "id": "SF_W4_035",
+    "unitId": "U8",
+    "subtopicCode": "8.4 Array Operations",
+    "question": "Which of the following concepts make extensive use of arrays?",
+    "options": [
+      "Binary trees",
+      "Scheduling of processes",
+      "Caching",
+      "Spatial locality"
+    ],
+    "correctIndex": 3,
+    "explanation": "Arrays store elements contiguously in memory, directly exploiting spatial locality for efficient CPU cache usage.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-array-array-operations/"
+  },
+  {
+    "id": "SF_W4_036",
+    "unitId": "U8",
+    "subtopicCode": "8.4 Array Operations",
+    "question": "What are the advantages of arrays?",
+    "options": [
+      "Objects of mixed data types can be stored",
+      "Elements in an array cannot be sorted",
+      "Index of first element of an array is 1",
+      "Easier to store elements of same data type"
+    ],
+    "correctIndex": 3,
+    "explanation": "Arrays simplify storing and indexing homogeneous elements of the same data type under a single identifier.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-array-array-operations/"
+  },
+  {
+    "id": "SF_W4_037",
+    "unitId": "U8",
+    "subtopicCode": "8.4 Array Operations",
+    "question": "What are the disadvantages of arrays?",
+    "options": [
+      "Data structure like queue or stack cannot be implemented",
+      "There are chances of wastage of memory space if elements inserted in an array are lesser than the allocated size",
+      "Index value of an array can be negative",
+      "Elements are sequentially accessed"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because arrays have a fixed allocated size, unused slots waste memory when fewer elements are stored.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-array-array-operations/"
+  },
+  {
+    "id": "SF_W4_038",
+    "unitId": "U8",
+    "subtopicCode": "8.4 Array Operations",
+    "question": "Assuming int is of 4bytes, what is the size of int arr[15];?",
+    "options": [
+      "15",
+      "19",
+      "11",
+      "60"
+    ],
+    "correctIndex": 3,
+    "explanation": "An array of 15 integers of 4 bytes each occupies 15 * 4 = 60 bytes of memory.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-array-array-operations/"
+  },
+  {
+    "id": "SF_W4_039",
+    "unitId": "U8",
+    "subtopicCode": "8.4 Array Operations",
+    "question": "In general, the index of the first element in an array is __________",
+    "options": [
+      "0",
+      "-1",
+      "2",
+      "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Most programming languages use 0-based indexing so the index directly represents the offset from the base address.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-array-array-operations/"
+  },
+  {
+    "id": "SF_W4_040",
+    "unitId": "U8",
+    "subtopicCode": "8.4 Array Operations",
+    "question": "Elements in an array are accessed _____________",
+    "options": [
+      "randomly",
+      "sequentially",
+      "exponentially",
+      "logarithmically"
+    ],
+    "correctIndex": 0,
+    "explanation": "Any array element can be accessed directly in O(1) time via base address plus index offset, providing random access.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-array-array-operations/"
+  },
+  {
+    "id": "SF_W4_041",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Singly Linked List",
+    "question": "Which of the following is not a disadvantage to the usage of array?",
+    "options": [
+      "Fixed size",
+      "There are chances of wastage of memory space if elements inserted in an array are lesser than the allocated size",
+      "Insertion based on position",
+      "Accessing elements at specified positions"
+    ],
+    "correctIndex": 3,
+    "explanation": "Direct O(1) access to elements at specified positions is an advantage of arrays, not a disadvantage.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-single-linked-lists/"
+  },
+  {
+    "id": "SF_W4_042",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Singly Linked List",
+    "question": "What is the time complexity of inserting at the end in dynamic arrays?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(logn)",
+      "Either O(1) or O(n)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Appending takes O(1) when spare capacity exists and O(n) when the underlying array must be resized and copied.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-single-linked-lists/"
+  },
+  {
+    "id": "SF_W4_043",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Singly Linked List",
+    "question": "What is the time complexity to count the number of elements in the linked list?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(logn)",
+      "O(n2)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Without a stored size counter, counting elements requires traversing all n nodes sequentially in O(n) time.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-single-linked-lists/"
+  },
+  {
+    "id": "SF_W4_044",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Singly Linked List",
+    "question": "Which of the following performs deletion of the last element in the list? Given below is the Node class.\nclass Node\n{\n\tprotected Node next;\n\tprotected Object ele;\n\tNode(Object e,Node n)\n\t{\n\t\tele = e;\n\t\tnext = n;\n\t}\n\tpublic void setNext(Node n)\n\t{\n\t\tnext = n;\n\t}\n\tpublic void setEle(Object e)\n\t{\n\t\tele = e;\n\t}\n\tpublic Node getNext()\n\t{\n\t\treturn next;\n\t}\n\tpublic Object getEle()\n\t{\n\t\treturn ele;\n\t}\n}\nclass SLL\n{\n\tNode head;\n\tint size;\n\tSLL()\n\t{\n\t\tsize = 0;\n\t}\n}",
+    "options": [
+      "public Node removeLast()\n{\n\tif(size == 0)\n\treturn null;\n\tNode cur;\n\tNode temp;\n\tcur = head;\n\twhile(cur.getNext() != null)\n\t{\n\t\t temp = cur;\n\t\t cur = cur.getNext();\n        }\n\ttemp.setNext(null);\n\tsize--;\n\treturn cur;\n}",
+      "public void removeLast()\n{\n\tif(size == 0)\n\treturn null;\n\tNode cur;\n\tNode temp;\n\tcur = head;\n\twhile(cur != null)\n\t{\n\t\ttemp = cur;\n\t\tcur = cur.getNext();\n        }\n\ttemp.setNext(null);\n\treturn cur;\n}",
+      "public void removeLast()\n{\n\tif(size == 0)\n\t    return null;\n\tNode cur;\n\tNode temp;\n\tcur = head;\n\twhile(cur != null)\n\t{\n\t\tcur = cur.getNext();\n\t\ttemp = cur;\n\t }\n\ttemp.setNext(null);\n\treturn cur;\n}",
+      "public void removeLast()\n{\n\tif(size == 0)\n\t\treturn null;\n\tNode cur;\n\tNode temp;\n\tcur = head;\n\twhile(cur.getNext() != null)\n\t{\n\t\tcur = cur.getNext();\n\t\ttemp = cur;\n\t}\n\ttemp.setNext(null);\n\treturn cur;\n}"
+    ],
+    "correctIndex": 0,
+    "explanation": "Option a declares return type Node, keeps temp at the penultimate node while advancing cur to the tail, unlinks cur, and decrements size.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-single-linked-lists/"
+  },
+  {
+    "id": "SF_W4_045",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Singly Linked List",
+    "question": "What is the functionality of the following code?\npublic void function(Node node)\n{\n\tif(size == 0)\n\t\thead = node;\n\telse\n\t{\n\t\tNode temp,cur;\n\t\tfor(cur = head; (temp = cur.getNext())!=null; cur = temp);\n\t\tcur.setNext(node);\n\t}\n\tsize++;\n}",
+    "options": [
+      "Inserting a node at the beginning of the list",
+      "Deleting a node at the beginning of the list",
+      "Inserting a node at the end of the list",
+      "Deleting a node at the end of the list"
+    ],
+    "correctIndex": 2,
+    "explanation": "The loop advances cur until cur.getNext() is null (the tail) and links the new node after it.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-single-linked-lists/"
+  },
+  {
+    "id": "SF_W4_046",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Singly Linked List",
+    "question": "What is the space complexity for deleting a linked list?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "Either O(1) or O(n)",
+      "O(logn)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Iterative deletion of a linked list uses only a constant number of pointer variables, requiring O(1) auxiliary space.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-single-linked-lists/"
+  },
+  {
+    "id": "SF_W4_047",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Singly Linked List",
+    "question": "How would you delete a node in the singly linked list? The position to be deleted is given.",
+    "options": [
+      "public void delete(int pos)\n{\n\tif(pos < 0)\n\tpos = 0;\n\tif(pos > size)\n\tpos = size;\n\tif( size == 0)\n\treturn;\n\tif(pos == 0)\n\thead = head.getNext();\n\telse\n\t{\n\t    Node temp = head;\n\t    for(int i=1; i<pos; i++)\n            {\n\t\ttemp = temp.getNext();\n            }\n\t    temp.setNext(temp.getNext().getNext());\n\t}\n\t    size--;\n}",
+      "public void delete(int pos)\n{\n\tif(pos < 0)\n\tpos = 0;\n\tif(pos > size)\n\tpos = size;\n\tif( size == 0)\n\treturn;\n\tif(pos == 0)\n\thead = head.getNext();\n\telse\n\t{\n\t    Node temp = head;\n\t    for(int i=1; i<pos; i++)\n\t    {\n\t\ttemp = temp.getNext();\n\t    }\n\t    temp.setNext(temp.getNext());\n\t}\n\t    size--;\n}",
+      "public void delete(int pos)\n{\n        if(pos < 0)\n\tpos = 0;\n\tif(pos > size)\n\tpos = size;\n\tif( size == 0)\n\treturn;\n\tif(pos == 0)\n\thead = head.getNext();\n\telse\n\t{\n\t    Node temp = head;\n\t    for(int i=1; i<pos; i++)\n\t    {\n\t\ttemp = temp.getNext().getNext();\n            }\n\t    temp.setNext(temp.getNext().getNext());\n\t}\n\t    size--;\n}",
+      "public void delete(int pos)\n{\n        if(pos < 0)\n        pos = 0;\n        if(pos > size)\n        pos = size;\n        if( size == 0)\n\treturn;\n\tif(pos == 0)\n\thead = head.getNext();\n\telse\n\t{\n\t    Node temp = head;\n\t    for(int i=0; i<pos; i++)\n\t    {\n\t\ttemp = temp.getNext();\n\t    }\n\t    temp.setNext(temp.getNext().getNext());\n\t}\n\tsize--;\n}"
+    ],
+    "correctIndex": 0,
+    "explanation": "Option a advances temp from head to index pos - 1 (via i = 1 to pos - 1) and bypasses the target node with temp.setNext(temp.getNext().getNext()).",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-single-linked-lists/"
+  },
+  {
+    "id": "SF_W4_048",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Singly Linked List",
+    "question": "Which of these is not an application of a linked list?",
+    "options": [
+      "To implement file systems",
+      "For separate chaining in hash-tables",
+      "To implement non-binary trees",
+      "Random Access of elements"
+    ],
+    "correctIndex": 3,
+    "explanation": "Linked lists only support sequential traversal from head and cannot perform O(1) random access by index.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-single-linked-lists/"
+  },
+  {
+    "id": "SF_W4_049",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Singly Linked List",
+    "question": "Which of the following piece of code has the functionality of counting the number of elements in the list?",
+    "options": [
+      "public int length(Node head)\n{\n\tint size = 0;\n\tNode cur = head;\n\twhile(cur!=null)\n\t{\n\t    size++;\n\t    cur = cur.getNext();\n\t}\n\treturn size;\n}",
+      "public int length(Node head)\n{\n        int size = 0;\n\tNode cur = head;\n\twhile(cur!=null)\n\t{\n\t    cur = cur.getNext();\n\t    size++;\n\t}\n\treturn size;\n}",
+      "public int length(Node head)\n{\n\tint size = 0;\n\tNode cur = head;\n\twhile(cur!=null)\n\t{\n\t    size++;\n\t    cur = cur.getNext();\n\t}\n}",
+      "public int length(Node head)\n{\n\tint size = 0;\n\tNode cur = head;\n\twhile(cur!=null)\n\t{\n\t    size++;\n\t    cur = cur.getNext().getNext();\n\t}\n\treturn size;\n}"
+    ],
+    "correctIndex": 0,
+    "explanation": "Option a traverses every node one step at a time while incrementing size and returns the total count.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-single-linked-lists/"
+  },
+  {
+    "id": "SF_W4_050",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Singly Linked List",
+    "question": "How do you insert an element at the beginning of the list?",
+    "options": [
+      "public void insertBegin(Node node)\n{\n\tnode.setNext(head);\n\thead = node;\n\tsize++;\n}",
+      "public void insertBegin(Node node)\n{\n\thead = node;\n\tnode.setNext(head);\n\tsize++;\n}",
+      "public void insertBegin(Node node)\n{\n\tNode temp = head.getNext()\n\tnode.setNext(temp);\n\thead = node;\n\tsize++;\n}",
+      "public void insertBegin(Node node)\n{\n\tNode temp = head.getNext()\n\tnode.setNext(temp);\n\tnode = head;\n\tsize++;\n}"
+    ],
+    "correctIndex": 0,
+    "explanation": "You must point the new node's next reference to the current head before updating head to the new node.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-single-linked-lists/"
+  },
+  {
+    "id": "SF_W4_051",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Singly Linked List",
+    "question": "What is the functionality of the following piece of code?\npublic int function(int data)\n{\n\tNode temp = head;\n\tint var = 0;\n\twhile(temp != null)\n\t{\n\t\tif(temp.getData() == data)\n\t\t{\n\t\t\treturn var;\n\t\t}\n\t\tvar = var+1;\n\t\ttemp = temp.getNext();\n\t}\n\treturn Integer.MIN_VALUE;\n}",
+    "options": [
+      "Find and delete a given element in the list",
+      "Find and return the given element in the list",
+      "Find and return the position of the given element in the list",
+      "Find and insert a new element in the list"
+    ],
+    "correctIndex": 2,
+    "explanation": "The method increments index counter var as it traverses and returns var when temp.getData() matches data.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-single-linked-lists/"
+  },
+  {
+    "id": "SF_W4_052",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Queue Operations",
+    "question": "A linear list of elements in which deletion can be done from one end (front) and insertion can take place only at the other end (rear) is known as _____________",
+    "options": [
+      "Queue",
+      "Stack",
+      "Tree",
+      "Linked list"
+    ],
+    "correctIndex": 0,
+    "explanation": "A queue enforces enqueue at the rear and dequeue from the front.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-queue-operations/"
+  },
+  {
+    "id": "SF_W4_053",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Queue Operations",
+    "question": "The data structure required for Breadth First Traversal on a graph is?",
+    "options": [
+      "Stack",
+      "Array",
+      "Queue",
+      "Tree"
+    ],
+    "correctIndex": 2,
+    "explanation": "BFS explores vertices level by level by storing discovered neighbors in a FIFO queue.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-queue-operations/"
+  },
+  {
+    "id": "SF_W4_054",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Queue Operations",
+    "question": "A queue follows __________",
+    "options": [
+      "FIFO (First In First Out) principle",
+      "LIFO (Last In First Out) principle",
+      "Ordered array",
+      "Linear tree"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a standard queue, the earliest element inserted is the first element removed (FIFO).",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-queue-operations/"
+  },
+  {
+    "id": "SF_W4_055",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Queue Operations",
+    "question": "Circular Queue is also known as ________",
+    "options": [
+      "Ring Buffer",
+      "Square Buffer",
+      "Rectangle Buffer",
+      "Curve Buffer"
+    ],
+    "correctIndex": 0,
+    "explanation": "A circular queue wraps rear back to the start of a fixed array, forming a ring buffer.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-queue-operations/"
+  },
+  {
+    "id": "SF_W4_056",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Queue Operations",
+    "question": "If the elements “A”, “B”, “C” and “D” are placed in a queue and are deleted one at a time, in what order will they be removed?",
+    "options": [
+      "ABCD",
+      "DCBA",
+      "DCAB",
+      "ABDC"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because queues are FIFO, elements inserted in order A, B, C, D are dequeued in the exact same order ABCD.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-queue-operations/"
+  },
+  {
+    "id": "SF_W4_057",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Queue Operations",
+    "question": "A data structure in which elements can be inserted or deleted at/from both ends but not in the middle is?",
+    "options": [
+      "Queue",
+      "Circular queue",
+      "Dequeue",
+      "Priority queue"
+    ],
+    "correctIndex": 2,
+    "explanation": "A double-ended queue (deque) permits insertions and deletions at both the front and rear ends.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-queue-operations/"
+  },
+  {
+    "id": "SF_W4_058",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Queue Operations",
+    "question": "A normal queue, if implemented using an array of size MAX_SIZE, gets full when?",
+    "options": [
+      "Rear = MAX_SIZE – 1",
+      "Front = (rear + 1)mod MAX_SIZE",
+      "Front = rear + 1",
+      "Rear = front"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a 0-indexed linear array queue of capacity MAX_SIZE, no further insertions are possible once Rear reaches MAX_SIZE - 1.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-queue-operations/"
+  },
+  {
+    "id": "SF_W4_059",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Queue Operations",
+    "question": "Queues serve major role in ______________",
+    "options": [
+      "Simulation of recursion",
+      "Simulation of arbitrary linked list",
+      "Simulation of limited resource allocation",
+      "Simulation of heap sort"
+    ],
+    "correctIndex": 2,
+    "explanation": "Queues model waiting lines for shared limited resources such as CPU scheduling, printer spools, and network buffers.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-queue-operations/"
+  },
+  {
+    "id": "SF_W4_060",
+    "unitId": "U8",
+    "subtopicCode": "8.6 Queue Operations",
+    "question": "Which of the following is not the type of queue?",
+    "options": [
+      "Ordinary queue",
+      "Single ended queue",
+      "Circular queue",
+      "Priority queue"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard queue variants include ordinary (linear) queues, circular queues, priority queues, and double-ended queues, not 'single ended queue'.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-queue-operations/"
+  },
+  {
+    "id": "SF_W4_061",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Bubble Sort",
+    "question": "What is an external sorting algorithm?",
+    "options": [
+      "Algorithm that uses tape or disk during the sort",
+      "Algorithm that uses main memory during the sort",
+      "Algorithm that involves swapping",
+      "Algorithm that are considered ‘in place’"
+    ],
+    "correctIndex": 0,
+    "explanation": "External sorting handles datasets too large for RAM by storing intermediate data on secondary storage like disks or tapes.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-bubble-sort/"
+  },
+  {
+    "id": "SF_W4_062",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Bubble Sort",
+    "question": "What is an internal sorting algorithm?",
+    "options": [
+      "Algorithm that uses tape or disk during the sort",
+      "Algorithm that uses main memory during the sort",
+      "Algorithm that involves swapping",
+      "Algorithm that are considered ‘in place’"
+    ],
+    "correctIndex": 1,
+    "explanation": "Internal sorting keeps the entire dataset in main memory (RAM) throughout the sorting process.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-bubble-sort/"
+  },
+  {
+    "id": "SF_W4_063",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Bubble Sort",
+    "question": "What is the worst case complexity of bubble sort?",
+    "options": [
+      "O(nlogn)",
+      "O(logn)",
+      "O(n)",
+      "O(n2)"
+    ],
+    "correctIndex": 3,
+    "explanation": "In the worst case (reverse-sorted input), bubble sort performs n(n-1)/2 comparisons and swaps, giving O(n^2).",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-bubble-sort/"
+  },
+  {
+    "id": "SF_W4_064",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Bubble Sort",
+    "question": "Select the appropriate code that performs bubble sort.",
+    "options": [
+      "for(int j=arr.length-1; j>=0; j--)\n{\n\tfor(int k=0; k<j; k++)\n\t{\n\t\tif(arr[k] > arr[k+1])\n\t\t{\n\t\t\tint temp = arr[k];\n\t\t\tarr[k] = arr[k+1];\n\t\t\tarr[k+1] = temp;\n\t\t}\n\t}\n}",
+      "for(int j=arr.length-1; j>=0; j--)\n{\n\tfor(int k=0; k<j; k++)\n\t{\n\t\tif(arr[k] < arr[k+1])\n\t\t{\n\t\t\tint temp = arr[k];\n\t\t\tarr[k] = arr[k+1];\n\t\t\tarr[k+1] = temp;\n\t\t}\n\t}\n}",
+      "for(int j=arr.length; j>=0; j--)\n{\n\tfor(int k=0; k<j; k++)\n\t{\n\t\tif(arr[k] > arr[k+1])\n\t\t{\n\t\t\tint temp = arr[k];\n\t\t\tarr[k] = arr[k+1];\n\t\t\tarr[k+1] = temp;\n\t\t}\n\t}\n}",
+      "for(int j=arr.length; j>=0; j--)\n{\n\tfor(int k=0; k<j; k++)\n\t{\n\t\tif(arr[k] > arr[k+2])\n\t\t{\n\t\t\tint temp = arr[k];\n\t\t\tarr[k] = arr[k+1];\n\t\t\tarr[k+1] = temp;\n\t\t}\n\t}\n}"
+    ],
+    "correctIndex": 0,
+    "explanation": "Option a starts j at arr.length - 1 so k + 1 stays within bounds and swaps whenever arr[k] > arr[k + 1] for ascending order.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-bubble-sort/"
+  },
+  {
+    "id": "SF_W4_065",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Bubble Sort",
+    "question": "What is the average case complexity of bubble sort?",
+    "options": [
+      "O(nlogn)",
+      "O(logn)",
+      "O(n)",
+      "O(n2)"
+    ],
+    "correctIndex": 3,
+    "explanation": "On average, bubble sort performs quadratic comparisons and swaps, resulting in O(n^2) time complexity.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-bubble-sort/"
+  },
+  {
+    "id": "SF_W4_066",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Bubble Sort",
+    "question": "Which of the following is not an advantage of optimised bubble sort over other sorting techniques in case of sorted elements?",
+    "options": [
+      "It is faster",
+      "Consumes less memory",
+      "Detects whether the input is already sorted",
+      "Consumes less time"
+    ],
+    "correctIndex": 1,
+    "explanation": "In-place algorithms like insertion sort and selection sort also use O(1) memory, so memory usage is not a unique advantage of bubble sort.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-bubble-sort/"
+  },
+  {
+    "id": "SF_W4_067",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Bubble Sort",
+    "question": "The given array is arr = {1, 2, 4, 3}. Bubble sort is used to sort the array elements. How many iterations will be done to sort the array?",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unoptimized bubble sort always executes all n = 4 outer-loop passes regardless of when the array becomes sorted.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-bubble-sort/"
+  },
+  {
+    "id": "SF_W4_068",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Bubble Sort",
+    "question": "How can you improve the best case efficiency in bubble sort? (The input is already sorted)",
+    "options": [
+      "boolean swapped = false;\n\tfor(int j=arr.length-1; j>=0 && swapped; j--)\n\t{\n\t\tswapped = true;\n\t\tfor(int k=0; k<j; k++)\n\t\t{\n\t\t\tif(arr[k] > arr[k+1])\n\t\t\t{\n\t\t\t\tint temp = arr[k];\n\t\t\t\tarr[k] = arr[k+1];\n\t\t\t\tarr[k+1] = temp;\n\t\t\t\tswapped = false;\n\t\t\t}\n\t\t}\n\t}",
+      "boolean swapped = true;\n\tfor(int j=arr.length-1; j>=0 && swapped; j--)\n\t{\n\t\tswapped = false;\n\t\tfor(int k=0; k<j; k++)\n\t\t{\n\t\t\tif(arr[k] > arr[k+1])\n\t\t\t{\n\t\t\t\tint temp = arr[k];\n\t\t\t\tarr[k] = arr[k+1];\n\t\t\t\tarr[k+1] = temp;\n\t\t\t}\n\t\t}\n\t}",
+      "boolean swapped = true;\n\tfor(int j=arr.length-1; j>=0 && swapped; j--)\n\t{\n\t\tswapped = false;\n\t\tfor(int k=0; k<j; k++)\n\t\t{\n\t\t\tif(arr[k] > arr[k+1])\n\t\t\t{\n\t\t\t\tint temp = arr[k];\n\t\t\t\tarr[k] = arr[k+1];\n\t\t\t\tarr[k+1] = temp;\n\t\t\t\tswapped = true;\n\t\t\t}\n\t\t}\n\t}",
+      "boolean swapped = true;\n\tfor(int j=arr.length-1; j>=0 && swapped; j--)\n\t{\n\t\tfor(int k=0; k<j; k++)\n\t\t{\n\t\t\tif(arr[k] > arr[k+1])\n\t\t\t{\n\t\t\t\tint temp = arr[k];\n\t\t\t\tarr[k] = arr[k+1];\n\t\t\t\tarr[k+1] = temp;\n\t\t\t\tswapped = true;\n\t\t\t}\n\t\t}\n\t}"
+    ],
+    "correctIndex": 2,
+    "explanation": "Option c initializes swapped = true, resets swapped = false before each pass, sets swapped = true only on a swap, and terminates early if no swaps occur.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-bubble-sort/"
+  },
+  {
+    "id": "SF_W4_069",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Bubble Sort",
+    "question": "What is the best case efficiency of bubble sort in the improvised version?",
+    "options": [
+      "O(nlogn)",
+      "O(logn)",
+      "O(n)",
+      "O(n2)"
+    ],
+    "correctIndex": 2,
+    "explanation": "With an early-exit swapped flag, an already-sorted array requires just one pass of n - 1 comparisons, yielding O(n).",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-bubble-sort/"
+  },
+  {
+    "id": "SF_W4_070",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Bubble Sort",
+    "question": "The given array is arr = {1,2,4,3}. Bubble sort is used to sort the array elements. How many iterations will be done to sort the array with improvised version?",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "0"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pass 1 swaps 4 and 3 to produce {1,2,3,4}, and pass 2 detects zero swaps and exits, taking 2 outer iterations.",
+    "sourceUrl": "https://www.sanfoundry.com/data-structure-questions-answers-bubble-sort/"
+  },
+  {
+    "id": "SF_W4_071",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "Merge sort uses which of the following technique to implement sorting?",
+    "options": [
+      "backtracking",
+      "greedy algorithm",
+      "divide and conquer",
+      "dynamic programming"
+    ],
+    "correctIndex": 2,
+    "explanation": "Merge sort divides the array into halves, recursively sorts each half, and merges the sorted subarrays.",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_072",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "What is the average case time complexity of merge sort?",
+    "options": [
+      "O(n log n)",
+      "O(n2)",
+      "O(n2 log n)",
+      "O(n log n2)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Merge sort divides the input log n times and performs O(n) merging work per level, giving O(n log n).",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_073",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "What is the auxiliary space complexity of merge sort?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard merge sort allocates temporary arrays totaling O(n) space to merge sorted halves.",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_074",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "What is the worst case time complexity of merge sort?",
+    "options": [
+      "O(n log n)",
+      "O(n2)",
+      "O(n2 log n)",
+      "O(n log n2)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Merge sort always splits at the midpoint regardless of input order, guaranteeing O(n log n) worst-case time.",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_075",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "Which of the following method is used for sorting in merge sort?",
+    "options": [
+      "merging",
+      "partitioning",
+      "selection",
+      "exchanging"
+    ],
+    "correctIndex": 0,
+    "explanation": "Merge sort builds sorted sequences by merging smaller already-sorted subarrays in linear time.",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_076",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "What will be the best case time complexity of merge sort?",
+    "options": [
+      "O(n log n)",
+      "O(n2)",
+      "O(n2 log n)",
+      "O(n log n2)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Even when the input is already sorted, merge sort splits and merges through all log n levels in O(n log n) time.",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_077",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "Which of the following is not a variant of merge sort?",
+    "options": [
+      "in-place merge sort",
+      "bottom up merge sort",
+      "top down merge sort",
+      "linear merge sort"
+    ],
+    "correctIndex": 3,
+    "explanation": "Top-down, bottom-up, and in-place merge sorts are recognized variants, whereas linear merge sort is not.",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_078",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "Choose the incorrect statement about merge sort from the following?",
+    "options": [
+      "it is a comparison based sort",
+      "it is an adaptive algorithm",
+      "it is not an in place algorithm",
+      "it is stable algorithm"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard merge sort is not adaptive because its runtime does not improve on nearly sorted arrays.",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_079",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "Which of the following is not in place sorting algorithm by default?",
+    "options": [
+      "merge sort",
+      "quick sort",
+      "heap sort",
+      "insertion sort"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard merge sort requires O(n) extra buffer memory for merging rather than sorting in place.",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_080",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "Which of the following is not a stable sorting algorithm?",
+    "options": [
+      "Quick sort",
+      "Cocktail sort",
+      "Bubble sort",
+      "Merge sort"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard quicksort swaps non-adjacent elements across partitions and does not preserve the relative order of equal keys.",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_081",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "Which of the following stable sorting algorithm takes the least time when applied to an almost sorted array?",
+    "options": [
+      "Quick sort",
+      "Insertion sort",
+      "Selection sort",
+      "Merge sort"
+    ],
+    "correctIndex": 1,
+    "explanation": "Insertion sort is stable and adaptive, running in near-linear O(n) time when the array is almost sorted.",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_082",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "Which of the following sorting algorithm makes use of merge sort?",
+    "options": [
+      "tim sort",
+      "intro sort",
+      "bogo sort",
+      "quick sort"
+    ],
+    "correctIndex": 0,
+    "explanation": "Timsort is a hybrid sorting algorithm combining insertion sort on small runs with merge sort.",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_083",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "Choose the correct code for merge sort.",
+    "options": [
+      "void merge_sort(int arr[], int left, int right)\n{\n    if (left > right)\n    {\n \n        int mid = (right-left)/2;\n        merge_sort(arr, left, mid);\n        merge_sort(arr, mid+1, right);\n \n        merge(arr, left, mid, right); //function to merge sorted arrays\n    }\n}",
+      "void merge_sort(int arr[], int left, int right)\n{\n    if (left < right)\n    {\n \n        int mid = left+(right-left)/2;\n        merge_sort(arr, left, mid);\n        merge_sort(arr, mid+1, right);\n \n        merge(arr, left, mid, right); //function to merge sorted arrays\n    }\n}",
+      "void merge_sort(int arr[], int left, int right)\n{\n    if (left < right)\n    {\n \n        int mid = left+(right-left)/2;\nmerge(arr, left, mid, right); //function to merge sorted arrays\n        merge_sort(arr, left, mid);\n        merge_sort(arr, mid+1, right);\n \n \n    }\n}",
+      "void merge_sort(int arr[], int left, int right)\n{\n    if (left < right)\n    {\n \n        int mid = (right-left)/2;\nmerge(arr, left, mid, right); //function to merge sorted arrays\n        merge_sort(arr, left, mid);\n        merge_sort(arr, mid+1, right);\n \n \n    }\n}"
+    ],
+    "correctIndex": 1,
+    "explanation": "Option b recurses only when left < right, computes mid safely, sorts both halves first, and then calls merge.",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_084",
+    "unitId": "U8",
+    "subtopicCode": "8.8 Merge Sort",
+    "question": "Which of the following sorting algorithm does not use recursion?",
+    "options": [
+      "quick sort",
+      "merge sort",
+      "heap sort",
+      "bottom up merge sort"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bottom-up merge sort iteratively merges subarrays of sizes 1, 2, 4, 8, ... without recursive calls.",
+    "sourceUrl": "https://www.sanfoundry.com/merge-sort-multiple-choice-questions-answers-mcqs/"
+  },
+  {
+    "id": "SF_W4_085",
+    "unitId": "U9",
+    "subtopicCode": "9.5 Web Servers",
+    "question": "Which of the following is not a web server?",
+    "options": [
+      "Apache tomcat",
+      "BlueGriffon",
+      "Jetty",
+      "Tornado"
+    ],
+    "correctIndex": 1,
+    "explanation": "BlueGriffon is a WYSIWYG HTML/web editor, whereas Apache Tomcat, Jetty, and Tornado are web/application servers.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-web-servers/"
+  },
+  {
+    "id": "SF_W4_086",
+    "unitId": "U9",
+    "subtopicCode": "9.5 Web Servers",
+    "question": "Which of the following interface is not supported by LightTPD?",
+    "options": [
+      "FastCGI",
+      "SCGI",
+      "GCGI",
+      "CGI"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lighttpd supports FastCGI, SCGI, and CGI gateway interfaces, whereas GCGI is not a standard web server interface.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-web-servers/"
+  },
+  {
+    "id": "SF_W4_087",
+    "unitId": "U9",
+    "subtopicCode": "9.5 Web Servers",
+    "question": "Which of the following is not a prepackaged server stack?",
+    "options": [
+      "WAMP",
+      "XAAMP",
+      "MAMP",
+      "NAMP"
+    ],
+    "correctIndex": 3,
+    "explanation": "WAMP, XAMPP, and MAMP are widely used prepackaged Apache/MySQL/PHP server stacks, whereas NAMP is not.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-web-servers/"
+  },
+  {
+    "id": "SF_W4_088",
+    "unitId": "U9",
+    "subtopicCode": "9.5 Web Servers",
+    "question": "Which of the following is not a channel of mozilla?",
+    "options": [
+      "Firefox",
+      "Firefox alpha",
+      "Firefox Beta",
+      "Firefox Aurora"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mozilla Firefox release channels include Release (Firefox), Beta, Aurora (Developer Edition), and Nightly, not Firefox alpha.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-web-servers/"
+  },
+  {
+    "id": "SF_W4_089",
+    "unitId": "U9",
+    "subtopicCode": "9.5 Web Servers",
+    "question": "Which of the following are automatically loaded and operates as a part of browser?",
+    "options": [
+      "Add-ons",
+      "Plug-ins",
+      "Utilities",
+      "Widgets"
+    ],
+    "correctIndex": 1,
+    "explanation": "Browser plug-ins load automatically to handle embedded media or specialized content types directly inside the browser.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-web-servers/"
+  },
+  {
+    "id": "SF_W4_090",
+    "unitId": "U9",
+    "subtopicCode": "9.5 Web Servers",
+    "question": "Which of the following allows user to view a webpage?",
+    "options": [
+      "Operating System",
+      "Website",
+      "Interpreter",
+      "Internet Browser"
+    ],
+    "correctIndex": 3,
+    "explanation": "An Internet (web) browser fetches, parses, and renders HTML, CSS, and scripts so users can view webpages.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-web-servers/"
+  },
+  {
+    "id": "SF_W4_091",
+    "unitId": "U9",
+    "subtopicCode": "9.5 Web Servers",
+    "question": "What is DOM?",
+    "options": [
+      "Hierarchy of objects in ASP.NET",
+      "Application programming interface",
+      "Convention for representing and interacting with objects in html documents",
+      "Language dependent application programming"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Document Object Model (DOM) is a cross-platform convention representing HTML/XML documents as a tree of objects.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-web-servers/"
+  },
+  {
+    "id": "SF_W4_092",
+    "unitId": "U9",
+    "subtopicCode": "9.5 Web Servers",
+    "question": "<meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> is used to _________",
+    "options": [
+      "make web page compatible only with IE8",
+      "mimic behaviour of IE8",
+      "make web page incompatible only with IE8",
+      "make web page compatible with IE7 and IE8"
+    ],
+    "correctIndex": 1,
+    "explanation": "The X-UA-Compatible IE=8 meta tag instructs Internet Explorer to render the page using IE8 standards mode behavior.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-web-servers/"
+  },
+  {
+    "id": "SF_W4_093",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "Each cell of the table can be represented by using __________",
+    "options": [
+      "<tr>",
+      "<td>",
+      "<th>",
+      "<thead>"
+    ],
+    "correctIndex": 1,
+    "explanation": "The <td> (table data) tag defines a standard data cell inside an HTML table row.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_094",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "For heading we can use ____________",
+    "options": [
+      "<td>",
+      "<tr>",
+      "<thead>",
+      "<th>"
+    ],
+    "correctIndex": 3,
+    "explanation": "The <th> (table header) element defines an individual header cell inside an HTML table.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_095",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "Headings of table lies inside ___________",
+    "options": [
+      "<thead>",
+      "<tfoot>",
+      "<th>",
+      "<tbody>"
+    ],
+    "correctIndex": 0,
+    "explanation": "The <thead> element groups the header row(s) of an HTML table.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_096",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "Which of the following is not the element associated with HTML table layout?",
+    "options": [
+      "size",
+      "spanning",
+      "alignment",
+      "color"
+    ],
+    "correctIndex": 3,
+    "explanation": "Table layout handles sizing, row/column spanning, and alignment, while color is purely presentational styling.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_097",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "Which of the following element is not associated with a class attribute?",
+    "options": [
+      "Row",
+      "<thead>",
+      "Column cell",
+      "Rows"
+    ],
+    "correctIndex": 0,
+    "explanation": "In HTML table markup, actual tags such as <tr>, <thead>, and <td> accept the class attribute, unlike the plain concept 'Row'.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_098",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "For adding caption to the table we use ____________",
+    "options": [
+      "<caption>",
+      "<thead>",
+      "<th>",
+      "<tr>"
+    ],
+    "correctIndex": 0,
+    "explanation": "The <caption> tag specifies the title or caption for an HTML <table>.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_099",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "border-spacing is given in _____________",
+    "options": [
+      "pixels",
+      "cm",
+      "mm",
+      "inch"
+    ],
+    "correctIndex": 0,
+    "explanation": "CSS border-spacing between adjacent table cells is commonly specified in pixels (px).",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_100",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "Borders can’t be applied on ________________",
+    "options": [
+      "<th>",
+      "<td>",
+      "<tr>",
+      "<thead>"
+    ],
+    "correctIndex": 2,
+    "explanation": "In standard separated-border table rendering, CSS borders do not apply directly to <tr> row elements.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_101",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "Which attribute defines numbers of columns in a group?",
+    "options": [
+      "width=multi-length[CN].",
+      "span=number[CN].",
+      "scope=scope-name[CN].",
+      "headers=idrefs[CS]."
+    ],
+    "correctIndex": 1,
+    "explanation": "The span attribute on <colgroup> or <col> specifies how many consecutive columns the group covers.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_102",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "Which of the following does not specify a column width?",
+    "options": [
+      "Fixed",
+      "Percentage",
+      "Proportional",
+      "Pixels"
+    ],
+    "correctIndex": 0,
+    "explanation": "HTML column widths use pixels, percentages, or proportional (*) MultiLength values, not 'Fixed'.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_103",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "Scope attribute can’t have the value __________",
+    "options": [
+      "row",
+      "rowgroup",
+      "col",
+      "<head>"
+    ],
+    "correctIndex": 3,
+    "explanation": "The scope attribute on <th> accepts row, col, rowgroup, or colgroup, not <head>.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_104",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "Which of the following is not the value for frame attribute?",
+    "options": [
+      "above",
+      "void",
+      "none",
+      "box"
+    ],
+    "correctIndex": 2,
+    "explanation": "The HTML table frame attribute uses void (not none), above, below, hsides, vsides, lhs, rhs, box, and border.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_105",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "Which of the following is not the value for rules attribute?",
+    "options": [
+      "vsides",
+      "rows",
+      "all",
+      "groups"
+    ],
+    "correctIndex": 0,
+    "explanation": "The rules attribute accepts none, groups, rows, cols, and all, whereas vsides belongs to the frame attribute.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_106",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "Which of the following is not the value for align attribute?",
+    "options": [
+      "justify",
+      "char",
+      "middle",
+      "left"
+    ],
+    "correctIndex": 2,
+    "explanation": "Horizontal alignment accepts left, center, right, justify, and char, while middle is a vertical alignment (valign) value.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_107",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Tables",
+    "question": "valign attribute does not take the value __________________",
+    "options": [
+      "justify",
+      "middle",
+      "baseline",
+      "bottom"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vertical alignment (valign) takes top, middle, bottom, or baseline; justify is only for horizontal alignment.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-working-tables/"
+  },
+  {
+    "id": "SF_W4_108",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Lists",
+    "question": "Which tag is used for List items?",
+    "options": [
+      "<li>",
+      "<ol>",
+      "<ul>",
+      "<dl>"
+    ],
+    "correctIndex": 0,
+    "explanation": "The <li> tag defines each individual item inside an ordered (<ol>) or unordered (<ul>) list.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-numbered-bullet-definition-lists/"
+  },
+  {
+    "id": "SF_W4_109",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Lists",
+    "question": "Which element contains definition?",
+    "options": [
+      "<dl>",
+      "<dd>",
+      "<dt>",
+      "<ul>"
+    ],
+    "correctIndex": 1,
+    "explanation": "Inside a description list (<dl>), <dt> holds the term and <dd> holds its definition or description.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-numbered-bullet-definition-lists/"
+  },
+  {
+    "id": "SF_W4_110",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Lists",
+    "question": "Which of the following can’t be the value of list-style-type?",
+    "options": [
+      "square",
+      "circle",
+      "ellipse",
+      "disc"
+    ],
+    "correctIndex": 2,
+    "explanation": "CSS list-style-type supports disc, circle, and square markers, but not ellipse.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-numbered-bullet-definition-lists/"
+  },
+  {
+    "id": "SF_W4_111",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Lists",
+    "question": "For displaying a list horizontally, we can use ______________",
+    "options": [
+      "<dd>",
+      "display:inline",
+      "<dt>",
+      "type"
+    ],
+    "correctIndex": 1,
+    "explanation": "Setting display: inline on <li> elements places list items side-by-side horizontally instead of stacking vertically.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-numbered-bullet-definition-lists/"
+  },
+  {
+    "id": "SF_W4_112",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Lists",
+    "question": "Which attribute is only used with <ol>?",
+    "options": [
+      "value",
+      "type",
+      "compact",
+      "start"
+    ],
+    "correctIndex": 3,
+    "explanation": "The start attribute sets the starting number of an ordered list (<ol>) and is not valid on <ul> or <dl>.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-numbered-bullet-definition-lists/"
+  },
+  {
+    "id": "SF_W4_113",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Lists",
+    "question": "Which element is restricted to inline content?",
+    "options": [
+      "<dt>",
+      "<dd>",
+      "<ul>",
+      "<dl>"
+    ],
+    "correctIndex": 0,
+    "explanation": "In HTML4/XHTML DTDs, <dt> is restricted to inline content while <dd> can contain block-level flow content.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-numbered-bullet-definition-lists/"
+  },
+  {
+    "id": "SF_W4_114",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Lists",
+    "question": "Which element was designed for creating multicolumn directory lists?",
+    "options": [
+      "menu",
+      "dir",
+      "ul",
+      "ol"
+    ],
+    "correctIndex": 1,
+    "explanation": "The deprecated HTML <dir> element was originally created to display multicolumn directory listings.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-numbered-bullet-definition-lists/"
+  },
+  {
+    "id": "SF_W4_115",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Lists",
+    "question": "The content property does not include __________",
+    "options": [
+      "Strings",
+      "URIs",
+      "Normal",
+      "Color"
+    ],
+    "correctIndex": 3,
+    "explanation": "The CSS content property accepts strings, URIs, counters, and keywords like normal/none, but not color values.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-numbered-bullet-definition-lists/"
+  },
+  {
+    "id": "SF_W4_116",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Lists",
+    "question": "Which character is used to differentiating between choices to list items?",
+    "options": [
+      "‘|’",
+      "‘>’",
+      "‘#’",
+      "‘$’"
+    ],
+    "correctIndex": 0,
+    "explanation": "The vertical bar '|' is commonly used as a delimiter between inline navigation list choices.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-numbered-bullet-definition-lists/"
+  },
+  {
+    "id": "SF_W4_117",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Lists",
+    "question": "Which of the following is not true regarding to counter?",
+    "options": [
+      "counter(name,style)",
+      "counter(name)",
+      "counter(string)",
+      "counter(name,string,style)"
+    ],
+    "correctIndex": 3,
+    "explanation": "The CSS counter() function takes only one or two arguments (name and optional list-style-type), never three.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-numbered-bullet-definition-lists/"
+  },
+  {
+    "id": "SF_W4_118",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Lists",
+    "question": "Which property specifies the distance between nearest border edges of marker box and prinicipal box?",
+    "options": [
+      "marker-offset",
+      "counter increment",
+      "list-style",
+      "list-style-image"
+    ],
+    "correctIndex": 0,
+    "explanation": "The CSS2 marker-offset property defined the spacing between a list marker box and its principal block box.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-numbered-bullet-definition-lists/"
+  },
+  {
+    "id": "SF_W4_119",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "What is the default type of ‘type’ attribute of <input> element?",
+    "options": [
+      "Text",
+      "Password",
+      "Numerals",
+      "Special Characters"
+    ],
+    "correctIndex": 0,
+    "explanation": "If the type attribute is omitted or unrecognized on an <input> element, browsers default to type=\"text\".",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_120",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "Which of the following is a new input attribute introduce by HTML5?",
+    "options": [
+      "text",
+      "checkbox controls",
+      "submit buttons",
+      "date"
+    ],
+    "correctIndex": 3,
+    "explanation": "HTML5 introduced date (along with email, url, range, color, etc.) as a native <input> type.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_121",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "How does the color attribute work for a form?",
+    "options": [
+      "Changes color of the text",
+      "Changes background color",
+      "The color picker is defined by it",
+      "Changes color of the text as well as background"
+    ],
+    "correctIndex": 2,
+    "explanation": "Using <input type=\"color\"> renders an interactive color picker control in HTML5 forms.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_122",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "Which attribute is used for activation of JavaScript?",
+    "options": [
+      "button",
+      "checkbox",
+      "url",
+      "submit"
+    ],
+    "correctIndex": 0,
+    "explanation": "An <input type=\"button\"> creates a push button with no default submit/reset behavior, primarily used to trigger JavaScript.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_123",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "Which attribute defines the file-select field?",
+    "options": [
+      "file",
+      "checkbox",
+      "button",
+      "text"
+    ],
+    "correctIndex": 0,
+    "explanation": "Setting type=\"file\" on an <input> element creates a file-upload selector with a Browse button.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_124",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "How image attribute works?",
+    "options": [
+      "Sets an image background",
+      "Set an image as submit button",
+      "Set an image anywhere on the page",
+      "Bring default image to the page"
+    ],
+    "correctIndex": 1,
+    "explanation": "An <input type=\"image\"> displays a graphical image that acts as a form submit button.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_125",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "month attribute defines ___________",
+    "options": [
+      "the only month",
+      "month and year",
+      "date",
+      "date and time"
+    ],
+    "correctIndex": 1,
+    "explanation": "An <input type=\"month\"> control allows the user to select a specific month and year.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_126",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "week attribute defines ____________",
+    "options": [
+      "week",
+      "year",
+      "week and year",
+      "week, month and year"
+    ],
+    "correctIndex": 2,
+    "explanation": "An <input type=\"week\"> control lets the user pick a calendar week and year.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_127",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "tel attribute is supported by the _________ browser.",
+    "options": [
+      "Chrome",
+      "Safari",
+      "Opera",
+      "Internet Explorer"
+    ],
+    "correctIndex": 1,
+    "explanation": "Safari 8 was documented as supporting the HTML5 <input type=\"tel\"> input type in early browser compatibility tables.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_128",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "Which attribute is not used on new forms?",
+    "options": [
+      "size",
+      "text",
+      "name",
+      "maxlength"
+    ],
+    "correctIndex": 1,
+    "explanation": "size, name, and maxlength are <input> attributes, whereas text is a value of the type attribute rather than an attribute name.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_129",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "Which of the following is not used with password attribute?",
+    "options": [
+      "name",
+      "size",
+      "maxlength",
+      "min"
+    ],
+    "correctIndex": 3,
+    "explanation": "The min attribute applies to numeric/date range inputs, not <input type=\"password\"> fields.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_130",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "Which element is used to create multi-line text input?",
+    "options": [
+      "text",
+      "textarea",
+      "submit",
+      "radio button"
+    ],
+    "correctIndex": 1,
+    "explanation": "The <textarea> element creates a resizable multi-line plain-text editing control.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_131",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "Which attribute is not used for the radio type?",
+    "options": [
+      "name",
+      "value",
+      "checked",
+      "selected"
+    ],
+    "correctIndex": 3,
+    "explanation": "Radio buttons use checked to pre-select an option; selected is used on <option> inside <select>.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_132",
+    "unitId": "U9",
+    "subtopicCode": "9.3 HTML Forms",
+    "question": "Which attribute is used with <select> element?",
+    "options": [
+      "multiple",
+      "selected",
+      "name",
+      "value"
+    ],
+    "correctIndex": 0,
+    "explanation": "The multiple boolean attribute on <select> allows users to choose more than one option from the list.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-input-types-forms/"
+  },
+  {
+    "id": "SF_W4_133",
+    "unitId": "U9",
+    "subtopicCode": "9.4 CSS Layout",
+    "question": "Which of the following works as a sidebar?",
+    "options": [
+      "<aside>",
+      "<footer>",
+      "<details>",
+      "<section>"
+    ],
+    "correctIndex": 0,
+    "explanation": "The HTML5 <aside> element represents tangentially related content often styled as a sidebar.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-styling-html5-layout-css/"
+  },
+  {
+    "id": "SF_W4_134",
+    "unitId": "U9",
+    "subtopicCode": "9.4 CSS Layout",
+    "question": "Which of the following can’t be the value of float property?",
+    "options": [
+      "left",
+      "right",
+      "center",
+      "inherit"
+    ],
+    "correctIndex": 2,
+    "explanation": "CSS float accepts left, right, none, and inherit, but center is not a valid float value.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-styling-html5-layout-css/"
+  },
+  {
+    "id": "SF_W4_135",
+    "unitId": "U9",
+    "subtopicCode": "9.4 CSS Layout",
+    "question": "Which of the following can’t be the value of a clear property?",
+    "options": [
+      "left",
+      "inherit",
+      "right",
+      "center"
+    ],
+    "correctIndex": 3,
+    "explanation": "CSS clear accepts left, right, both, none, and inherit, never center.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-styling-html5-layout-css/"
+  },
+  {
+    "id": "SF_W4_136",
+    "unitId": "U9",
+    "subtopicCode": "9.4 CSS Layout",
+    "question": "Which of the following specifies what happens if content overflow an element’s box?",
+    "options": [
+      "overflow",
+      "overflow-x",
+      "overflow-y",
+      "float"
+    ],
+    "correctIndex": 0,
+    "explanation": "The CSS overflow shorthand property controls clipping or scrolling when content exceeds an element's box in either axis.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-styling-html5-layout-css/"
+  },
+  {
+    "id": "SF_W4_137",
+    "unitId": "U9",
+    "subtopicCode": "9.4 CSS Layout",
+    "question": "Which of the following was not previous layout mode?",
+    "options": [
+      "Block",
+      "Flexbox layout",
+      "Inline",
+      "Positioned"
+    ],
+    "correctIndex": 1,
+    "explanation": "Block, inline, table, and positioned were traditional CSS layout modes before CSS3 introduced Flexbox.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-styling-html5-layout-css/"
+  },
+  {
+    "id": "SF_W4_138",
+    "unitId": "U9",
+    "subtopicCode": "9.4 CSS Layout",
+    "question": "Which property defines in which direction the container wants to stack flex items?",
+    "options": [
+      "flex-flow",
+      "flex-wrap",
+      "flex-direction",
+      "align-content"
+    ],
+    "correctIndex": 2,
+    "explanation": "flex-direction sets the main axis along which flex items are laid out (row, row-reverse, column, or column-reverse).",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-styling-html5-layout-css/"
+  },
+  {
+    "id": "SF_W4_139",
+    "unitId": "U9",
+    "subtopicCode": "9.4 CSS Layout",
+    "question": "Which property is used to align flex items?",
+    "options": [
+      "align-items",
+      "justify-content",
+      "align-content",
+      "flex-grow"
+    ],
+    "correctIndex": 0,
+    "explanation": "The align-items property aligns flex items along the cross axis of the flex container.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-styling-html5-layout-css/"
+  },
+  {
+    "id": "SF_W4_140",
+    "unitId": "U9",
+    "subtopicCode": "9.4 CSS Layout",
+    "question": "Which of the following specifies initial length of flex item?",
+    "options": [
+      "flex-flow",
+      "flex-grow",
+      "flex-shrink",
+      "flex-basis"
+    ],
+    "correctIndex": 3,
+    "explanation": "flex-basis sets the initial main size of a flex item before remaining space is distributed.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-styling-html5-layout-css/"
+  },
+  {
+    "id": "SF_W4_141",
+    "unitId": "U9",
+    "subtopicCode": "9.4 CSS Layout",
+    "question": "Which of the following overrides container’s align-items property?",
+    "options": [
+      "order",
+      "align-self",
+      "align-items",
+      "flex"
+    ],
+    "correctIndex": 1,
+    "explanation": "align-self on an individual flex item overrides the cross-axis alignment set by the container's align-items.",
+    "sourceUrl": "https://www.sanfoundry.com/html-questions-answers-styling-html5-layout-css/"
+  },
+  {
+    "id": "SF_W4_142",
+    "unitId": "U10",
+    "subtopicCode": "10.1 Network Security",
+    "question": "The field that covers a variety of computer networks, both public and private, that are used in everyday jobs.",
+    "options": [
+      "Artificial Intelligence",
+      "ML",
+      "Network Security",
+      "IT"
+    ],
+    "correctIndex": 2,
+    "explanation": "Network security encompasses policies and mechanisms protecting public and private computer networks from unauthorized access.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security/"
+  },
+  {
+    "id": "SF_W4_143",
+    "unitId": "U10",
+    "subtopicCode": "10.1 Network Security",
+    "question": "Which is not an objective of network security?",
+    "options": [
+      "Identification",
+      "Authentication",
+      "Access control",
+      "Lock"
+    ],
+    "correctIndex": 3,
+    "explanation": "Identification, authentication, and access control are core network security objectives, whereas 'Lock' is not.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security/"
+  },
+  {
+    "id": "SF_W4_144",
+    "unitId": "U10",
+    "subtopicCode": "10.1 Network Security",
+    "question": "Which of these is a part of network identification?",
+    "options": [
+      "UserID",
+      "Password",
+      "OTP",
+      "fingerprint"
+    ],
+    "correctIndex": 0,
+    "explanation": "A UserID identifies who the user claims to be, whereas passwords, OTPs, and fingerprints authenticate that claim.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security/"
+  },
+  {
+    "id": "SF_W4_145",
+    "unitId": "U10",
+    "subtopicCode": "10.1 Network Security",
+    "question": "The process of verifying the identity of a user.",
+    "options": [
+      "Authentication",
+      "Identification",
+      "Validation",
+      "Verification"
+    ],
+    "correctIndex": 0,
+    "explanation": "Authentication validates a user's claimed identity using credentials such as passwords, tokens, or biometrics.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security/"
+  },
+  {
+    "id": "SF_W4_146",
+    "unitId": "U10",
+    "subtopicCode": "10.1 Network Security",
+    "question": "A concern of authentication that deals with user rights.",
+    "options": [
+      "General access",
+      "Functional authentication",
+      "Functional authorization",
+      "Auto verification"
+    ],
+    "correctIndex": 2,
+    "explanation": "Functional authorization determines what actions and resources an authenticated user has permission to use.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security/"
+  },
+  {
+    "id": "SF_W4_147",
+    "unitId": "U10",
+    "subtopicCode": "10.1 Network Security",
+    "question": "CHAP stands for?",
+    "options": [
+      "Challenge Handshake authentication protocol",
+      "Challenge Hardware authentication protocol",
+      "Circuit Hardware authentication protocol",
+      "Circuit Handshake authentication protocol"
+    ],
+    "correctIndex": 0,
+    "explanation": "CHAP stands for Challenge-Handshake Authentication Protocol, which periodically verifies peer identity via a three-way handshake.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security/"
+  },
+  {
+    "id": "SF_W4_148",
+    "unitId": "U10",
+    "subtopicCode": "10.1 Network Security",
+    "question": "Security features that control that can access resources in the OS.",
+    "options": [
+      "Authentication",
+      "Identification",
+      "Validation",
+      "Access control"
+    ],
+    "correctIndex": 3,
+    "explanation": "Access control enforces rules governing which subjects may read, write, or execute operating system resources.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security/"
+  },
+  {
+    "id": "SF_W4_149",
+    "unitId": "U10",
+    "subtopicCode": "10.1 Network Security",
+    "question": "An algorithm in encryption is called _____________",
+    "options": [
+      "Algorithm",
+      "Procedure",
+      "Cipher",
+      "Module"
+    ],
+    "correctIndex": 2,
+    "explanation": "A cipher is the cryptographic algorithm used to perform encryption and decryption.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security/"
+  },
+  {
+    "id": "SF_W4_150",
+    "unitId": "U10",
+    "subtopicCode": "10.1 Network Security",
+    "question": "The information that gets transformed in encryption is ____________",
+    "options": [
+      "Plain text",
+      "Parallel text",
+      "Encrypted text",
+      "Decrypted text"
+    ],
+    "correctIndex": 0,
+    "explanation": "Encryption transforms readable plaintext input into unreadable ciphertext.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security/"
+  },
+  {
+    "id": "SF_W4_151",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Security & Encryption",
+    "question": "WTLS stands for?",
+    "options": [
+      "Wireless Transport Security Layer",
+      "Wireless Transfer System Layer",
+      "Wireless Transfer Security Layer",
+      "Wireless Transport System Layer"
+    ],
+    "correctIndex": 0,
+    "explanation": "WTLS stands for Wireless Transport Layer Security (Wireless Transport Security Layer), the security layer of the WAP stack.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security-encryption/"
+  },
+  {
+    "id": "SF_W4_152",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Security & Encryption",
+    "question": "The protocol designed to make the security of wireless LAN as good as that of wired LAN.",
+    "options": [
+      "WTLS",
+      "WEP",
+      "RSN",
+      "WP"
+    ],
+    "correctIndex": 1,
+    "explanation": "WEP (Wired Equivalent Privacy) was the original IEEE 802.11 protocol aimed at matching wired LAN confidentiality.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security-encryption/"
+  },
+  {
+    "id": "SF_W4_153",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Security & Encryption",
+    "question": "A person who enjoys learning details about computers and how to enhance their capabilities.",
+    "options": [
+      "Cracker",
+      "Hacker",
+      "App controller",
+      "Site controller"
+    ],
+    "correctIndex": 1,
+    "explanation": "In traditional computing terminology, a hacker explores systems to understand and improve them, unlike a malicious cracker.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security-encryption/"
+  },
+  {
+    "id": "SF_W4_154",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Security & Encryption",
+    "question": "A program created by Farmer and Venema for auditing capability.",
+    "options": [
+      "SAAS",
+      "SATAN",
+      "SAN",
+      "SAT"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dan Farmer and Wietse Venema created SATAN (Security Administrator Tool for Analyzing Networks) in 1995 for vulnerability auditing.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security-encryption/"
+  },
+  {
+    "id": "SF_W4_155",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Security & Encryption",
+    "question": "A small program that changes the way a computer operates.",
+    "options": [
+      "Worm",
+      "Trojan",
+      "Bomb",
+      "Virus"
+    ],
+    "correctIndex": 3,
+    "explanation": "A computer virus attaches to host files or programs and alters normal system operation when executed.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security-encryption/"
+  },
+  {
+    "id": "SF_W4_156",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Security & Encryption",
+    "question": "A program that copies itself.",
+    "options": [
+      "Worm",
+      "Virus",
+      "Trojan",
+      "Bomb"
+    ],
+    "correctIndex": 0,
+    "explanation": "A worm is a standalone self-replicating program that propagates across networks without needing a host file.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security-encryption/"
+  },
+  {
+    "id": "SF_W4_157",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Security & Encryption",
+    "question": "An attack in which the site is not capable of answering valid request.",
+    "options": [
+      "Smurfing",
+      "Denial of service",
+      "E-mail bombing",
+      "Ping storm"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Denial-of-Service (DoS) attack exhausts system or bandwidth resources so legitimate requests cannot be served.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security-encryption/"
+  },
+  {
+    "id": "SF_W4_158",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Security & Encryption",
+    "question": "Creating a computer or paper audit that can help detect wrong doings.",
+    "options": [
+      "Auditing",
+      "Validation",
+      "RSN",
+      "Verification"
+    ],
+    "correctIndex": 0,
+    "explanation": "Security auditing records and reviews system events to detect policy violations or unauthorized activity.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security-encryption/"
+  },
+  {
+    "id": "SF_W4_159",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Security & Encryption",
+    "question": "An indirect form of surveillance.",
+    "options": [
+      "Honey pot",
+      "Logical",
+      "Security",
+      "Intrusion"
+    ],
+    "correctIndex": 0,
+    "explanation": "A honeypot is a decoy system designed to lure attackers and observe their techniques indirectly.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security-encryption/"
+  },
+  {
+    "id": "SF_W4_160",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Security & Encryption",
+    "question": "A malicious code hidden inside a seemingly harmless piece of code.",
+    "options": [
+      "Worm",
+      "Bomb",
+      "Trojan Horse",
+      "Virus"
+    ],
+    "correctIndex": 2,
+    "explanation": "A Trojan Horse disguises harmful payloads inside an apparently legitimate or useful program.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security-encryption/"
+  },
+  {
+    "id": "SF_W4_161",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Security & Encryption",
+    "question": "Attack in which a user creates a packet that appears to be something else.",
+    "options": [
+      "Smurfing",
+      "Trojan",
+      "E-mail bombing",
+      "Spoofing"
+    ],
+    "correctIndex": 3,
+    "explanation": "Spoofing falsifies packet headers (such as source IP or MAC address) to impersonate another trusted entity.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security-encryption/"
+  },
+  {
+    "id": "SF_W4_162",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Security & Encryption",
+    "question": "A technique in which a program attacks a network by exploiting IP broadcast addressing operations.",
+    "options": [
+      "Smurfing",
+      "Denial of service",
+      "E-mail bombing",
+      "Ping storm"
+    ],
+    "correctIndex": 0,
+    "explanation": "A Smurf attack sends spoofed ICMP echo requests to a network's IP broadcast address to flood the victim with replies.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security-encryption/"
+  },
+  {
+    "id": "SF_W4_163",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Security & Encryption",
+    "question": "An attack in which the user receives unwanted amount of e-mails.",
+    "options": [
+      "Smurfing",
+      "Denial of service",
+      "E-mail bombing",
+      "Ping storm"
+    ],
+    "correctIndex": 2,
+    "explanation": "E-mail bombing overwhelms a target inbox or mail server by sending massive volumes of unsolicited messages.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-network-security-encryption/"
+  },
+  {
+    "id": "SF_W4_164",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Encryption & Viruses",
+    "question": "A cipher in which the order is not preserved.",
+    "options": [
+      "Polyalphabetic substitution based",
+      "Transposition-based",
+      "Substitution based",
+      "Public key based"
+    ],
+    "correctIndex": 1,
+    "explanation": "A transposition cipher encrypts by rearranging the positions of plaintext characters rather than substituting them.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-encryption-viruses/"
+  },
+  {
+    "id": "SF_W4_165",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Encryption & Viruses",
+    "question": "A unique piece of information that is used in encryption.",
+    "options": [
+      "Cipher",
+      "Plain Text",
+      "Key",
+      "Cipher"
+    ],
+    "correctIndex": 2,
+    "explanation": "A cryptographic key is the secret parameter that controls how a cipher transforms plaintext into ciphertext.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-encryption-viruses/"
+  },
+  {
+    "id": "SF_W4_166",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Encryption & Viruses",
+    "question": "Study of creating and using encryption and decryption techniques.",
+    "options": [
+      "Cipher",
+      "Cryptography",
+      "Encryption",
+      "Decryption"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cryptography is the discipline focused on designing and applying secure encryption and decryption methods.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-encryption-viruses/"
+  },
+  {
+    "id": "SF_W4_167",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Encryption & Viruses",
+    "question": "The process of transforming plain text into unreadable text.",
+    "options": [
+      "Decryption",
+      "Encryption",
+      "Network Security",
+      "Information Hiding"
+    ],
+    "correctIndex": 1,
+    "explanation": "Encryption converts intelligible plaintext into ciphertext to protect confidentiality.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-encryption-viruses/"
+  },
+  {
+    "id": "SF_W4_168",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Encryption & Viruses",
+    "question": "A process of making the encrypted text readable again.",
+    "options": [
+      "Decryption",
+      "Encryption",
+      "Network Security",
+      "Information Hiding"
+    ],
+    "correctIndex": 0,
+    "explanation": "Decryption reverses encryption, restoring ciphertext back into its original readable plaintext.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-encryption-viruses/"
+  },
+  {
+    "id": "SF_W4_169",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Cryptography",
+    "question": "These ciphers replace a character or characters with a different character or characters, based on some key.",
+    "options": [
+      "Polyalphabetic substitution based",
+      "Transposition-based",
+      "Substitution based",
+      "Mono alphabetic substitution based"
+    ],
+    "correctIndex": 2,
+    "explanation": "Substitution ciphers replace units of plaintext with other symbols or characters according to a key mapping.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-cryptography/"
+  },
+  {
+    "id": "SF_W4_170",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Cryptography",
+    "question": "A type of cipher that uses multiple alphabetic strings.",
+    "options": [
+      "Substitution based",
+      "Transposition-based",
+      "Polyalphabetic substitution based",
+      "Mono alphabetic substitution based"
+    ],
+    "correctIndex": 2,
+    "explanation": "Polyalphabetic substitution ciphers cycle across multiple substitution alphabets to hide letter frequency.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-cryptography/"
+  },
+  {
+    "id": "SF_W4_171",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Cryptography",
+    "question": "An encryption technique with 2 keys is ______________",
+    "options": [
+      "Monoalphabetic Cipher",
+      "Cryptography",
+      "Private key cryptography",
+      "Public key cryptography"
+    ],
+    "correctIndex": 3,
+    "explanation": "Public-key (asymmetric) cryptography uses a mathematically linked pair of keys: one public and one private.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-cryptography/"
+  },
+  {
+    "id": "SF_W4_172",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Cryptography",
+    "question": "In public key cryptography, a key that decrypts the message.",
+    "options": [
+      "public key",
+      "unique key",
+      "private key",
+      "security key"
+    ],
+    "correctIndex": 2,
+    "explanation": "A message encrypted with the recipient's public key can only be decrypted by the recipient's secret private key.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-cryptography/"
+  },
+  {
+    "id": "SF_W4_173",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Cryptography",
+    "question": "DES stands for?",
+    "options": [
+      "Data Encryption Standard",
+      "Data Encryption Statistics",
+      "Data Encryption System",
+      "Data Encryption Sequence"
+    ],
+    "correctIndex": 0,
+    "explanation": "DES stands for Data Encryption Standard, a classic symmetric-key block cipher standardized by NIST.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-cryptography/"
+  },
+  {
+    "id": "SF_W4_174",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Cryptography",
+    "question": "Under DES, the data encryption standard took a 64-bit block of data and subjected it to ______ levels of encryption.",
+    "options": [
+      "64",
+      "8",
+      "16",
+      "4"
+    ],
+    "correctIndex": 2,
+    "explanation": "DES processes each 64-bit block through 16 Feistel rounds of permutation and substitution.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-cryptography/"
+  },
+  {
+    "id": "SF_W4_175",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Cryptography",
+    "question": "Triple-DES has ______ keys.",
+    "options": [
+      "1",
+      "2",
+      "5",
+      "4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Triple-DES commonly operates in 2-key (112-bit) or 3-key modes; among the choices, 2 keys is the valid configuration.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-cryptography/"
+  },
+  {
+    "id": "SF_W4_176",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Cryptography",
+    "question": "Encryption standard that is selected by the US government to replace DES.",
+    "options": [
+      "AES",
+      "BES",
+      "CES",
+      "DES"
+    ],
+    "correctIndex": 0,
+    "explanation": "AES (Advanced Encryption Standard) was adopted by NIST in 2001 to succeed DES.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-cryptography/"
+  },
+  {
+    "id": "SF_W4_177",
+    "unitId": "U10",
+    "subtopicCode": "10.5 Cryptography",
+    "question": "An electronic document that establishes your credentials when you are performing transactions.",
+    "options": [
+      "Digital code",
+      "OTP",
+      "E-mail",
+      "Digital certificate"
+    ],
+    "correctIndex": 3,
+    "explanation": "A digital certificate binds a public key to a verified identity via a trusted Certificate Authority.",
+    "sourceUrl": "https://www.sanfoundry.com/computer-fundamentals-questions-answers-cryptography/"
+  },
+  {
+    "id": "SF_W4_178",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Spyware & Threats",
+    "question": "________________ are unnecessary software which infiltrates user’s system, spy on user’s activities, stealing internet usage data & sensitive information of that user.",
+    "options": [
+      "Shareware",
+      "Spyware",
+      "Ransomware",
+      "Freeware"
+    ],
+    "correctIndex": 1,
+    "explanation": "Spyware covertly installs on a device to monitor user behavior and exfiltrate sensitive personal data.",
+    "sourceUrl": "https://www.sanfoundry.com/cyber-security-questions-answers-spywares/"
+  },
+  {
+    "id": "SF_W4_179",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Spyware & Threats",
+    "question": "They spy on our digital habits and spy on which data is more sensitive or useful for its creator. Who are ‘they’ referring to here?",
+    "options": [
+      "Shareware",
+      "Ransomware",
+      "Spyware",
+      "Freeware"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spyware tracks browsing habits, keystrokes, and sensitive files on behalf of its operator.",
+    "sourceUrl": "https://www.sanfoundry.com/cyber-security-questions-answers-spywares/"
+  },
+  {
+    "id": "SF_W4_180",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Spyware & Threats",
+    "question": "Spyware collects user’s personal data & spreads it to______________ data-firms, or its creator.",
+    "options": [
+      "advertisers",
+      "dark-market",
+      "antivirus company",
+      "share market"
+    ],
+    "correctIndex": 0,
+    "explanation": "Many spyware variants monetize harvested user profiles by selling them to advertisers and data brokers.",
+    "sourceUrl": "https://www.sanfoundry.com/cyber-security-questions-answers-spywares/"
+  },
+  {
+    "id": "SF_W4_181",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Spyware & Threats",
+    "question": "Which of the following activity is not done by spyware?",
+    "options": [
+      "sell internet usage data",
+      "capture credit card details",
+      "user’s personal identity",
+      "steal signature of the different virus"
+    ],
+    "correctIndex": 3,
+    "explanation": "Spyware targets user credentials, browsing history, and financial details rather than stealing antivirus virus signatures.",
+    "sourceUrl": "https://www.sanfoundry.com/cyber-security-questions-answers-spywares/"
+  },
+  {
+    "id": "SF_W4_182",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Spyware & Threats",
+    "question": "It actually infects your device easily & makes it hard to _____________",
+    "options": [
+      "delete",
+      "identify",
+      "modify",
+      "copy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Spyware hides in background processes to remain hard to identify and detect.",
+    "sourceUrl": "https://www.sanfoundry.com/cyber-security-questions-answers-spywares/"
+  },
+  {
+    "id": "SF_W4_183",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Spyware & Threats",
+    "question": "There are __________ main types of spyware.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spyware is commonly categorized into four main types: adware, system monitors, tracking cookies, and spy-trojans.",
+    "sourceUrl": "https://www.sanfoundry.com/cyber-security-questions-answers-spywares/"
+  },
+  {
+    "id": "SF_W4_184",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Spyware & Threats",
+    "question": "_____________ track the user’s online activities like search queries, history pages & downloads, for selling purposes.",
+    "options": [
+      "Ad-based spyware",
+      "System Monitors",
+      "Spy-trojans",
+      "Tracking cookies"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tracking cookies record browsing history, searches, and downloads across sites for profiling and targeted marketing.",
+    "sourceUrl": "https://www.sanfoundry.com/cyber-security-questions-answers-spywares/"
+  },
+  {
+    "id": "SF_W4_185",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Spyware & Threats",
+    "question": "_____________ tracks your data and displays those products as ads for promotions.",
+    "options": [
+      "Ad-based spyware",
+      "System Monitors",
+      "Spy-trojans",
+      "Tracking cookies"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ad-based spyware (adware) monitors user interests and serves targeted promotional advertisements.",
+    "sourceUrl": "https://www.sanfoundry.com/cyber-security-questions-answers-spywares/"
+  },
+  {
+    "id": "SF_W4_186",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Spyware & Threats",
+    "question": "_________________ disguises them as legitimate software & appear as Java or Flash Player updates. They will periodically collect your system data and send it to its creator.",
+    "options": [
+      "Ad-based spyware",
+      "System Monitors",
+      "Spy-trojans",
+      "Tracking cookies"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spy-trojans masquerade as trusted software or updates while covertly collecting and exfiltrating system data.",
+    "sourceUrl": "https://www.sanfoundry.com/cyber-security-questions-answers-spywares/"
+  },
+  {
+    "id": "SF_W4_187",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Spyware & Threats",
+    "question": "____________ records all your key-strokes, chat-room dialogs, program run in your system, and system details.",
+    "options": [
+      "Ad-based spyware",
+      "System Monitors",
+      "Spy-trojans",
+      "Tracking cookies"
+    ],
+    "correctIndex": 1,
+    "explanation": "System monitors (such as keyloggers) capture keystrokes, chats, running programs, and system state.",
+    "sourceUrl": "https://www.sanfoundry.com/cyber-security-questions-answers-spywares/"
+  },
+  {
+    "id": "SF_W4_188",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Spyware & Threats",
+    "question": "Which of the following do not lead you to invite spyware into your system?",
+    "options": [
+      "Accepting fishy prompt or pop-ups",
+      "Downloading apps from an unreliable source",
+      "Opening unknown attachments",
+      "Installing antivirus patches"
+    ],
+    "correctIndex": 3,
+    "explanation": "Applying legitimate antivirus patches strengthens system defense rather than introducing spyware.",
+    "sourceUrl": "https://www.sanfoundry.com/cyber-security-questions-answers-spywares/"
+  },
+  {
+    "id": "SF_W4_189",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Spyware & Threats",
+    "question": "Which of the following is not an anti-spyware tool?",
+    "options": [
+      "MalwareBytes Anti-Malware tool",
+      "SpyBot Search and Destroy",
+      "Emsisoft Emergency Kit",
+      "MS Firewall Defender"
+    ],
+    "correctIndex": 3,
+    "explanation": "Malwarebytes, Spybot Search & Destroy, and Emsisoft Emergency Kit are anti-spyware scanners, whereas MS Firewall Defender is not an anti-spyware tool.",
+    "sourceUrl": "https://www.sanfoundry.com/cyber-security-questions-answers-spywares/"
+  },
+  {
+    "id": "SF_W4_190",
+    "unitId": "U10",
+    "subtopicCode": "10.2 Spyware & Threats",
+    "question": "If you’ve accidentally clicked any pop-up which seems malicious, it is recommended to take steps to remove it and proactively change your ________ and delete browsing activities from web browser.",
+    "options": [
+      "passwords",
+      "email ID",
+      "name",
+      "address"
+    ],
+    "correctIndex": 0,
+    "explanation": "Changing passwords immediately limits damage if a malicious pop-up captured or exposed login credentials.",
+    "sourceUrl": "https://www.sanfoundry.com/cyber-security-questions-answers-spywares/"
+  },
+  {
+    "id": "SF_W4_191",
+    "unitId": "U11",
+    "subtopicCode": "11.1 SDLC Models",
+    "question": "Build & Fix Model is suitable for programming exercises of ___________ LOC (Line of Code).",
+    "options": [
+      "100-200",
+      "200-400",
+      "400-1000",
+      "above 1000"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ad-hoc Build & Fix works only for very small programs of roughly 100–200 lines of code.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-life-cycle-models/"
+  },
+  {
+    "id": "SF_W4_192",
+    "unitId": "U11",
+    "subtopicCode": "11.1 SDLC Models",
+    "question": "RAD stands for",
+    "options": [
+      "Relative Application Development",
+      "Rapid Application Development",
+      "Rapid Application Document",
+      "None of the mentioned"
+    ],
+    "correctIndex": 1,
+    "explanation": "RAD stands for Rapid Application Development, a lifecycle model emphasizing quick prototyping and iterative delivery.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-life-cycle-models/"
+  },
+  {
+    "id": "SF_W4_193",
+    "unitId": "U11",
+    "subtopicCode": "11.1 SDLC Models",
+    "question": "Which one of the following models is not suitable for accommodating any change?",
+    "options": [
+      "Build & Fix Model",
+      "Prototyping Model",
+      "RAD Model",
+      "Waterfall Model"
+    ],
+    "correctIndex": 3,
+    "explanation": "The sequential Waterfall model freezes requirements early and cannot easily accommodate late changes.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-life-cycle-models/"
+  },
+  {
+    "id": "SF_W4_194",
+    "unitId": "U11",
+    "subtopicCode": "11.1 SDLC Models",
+    "question": "Which is not one of the types of prototype of Prototyping Model?",
+    "options": [
+      "Horizontal Prototype",
+      "Vertical Prototype",
+      "Diagonal Prototype",
+      "Domain Prototype"
+    ],
+    "correctIndex": 2,
+    "explanation": "Prototyping includes horizontal, vertical, and domain prototypes, whereas 'Diagonal Prototype' does not exist.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-life-cycle-models/"
+  },
+  {
+    "id": "SF_W4_195",
+    "unitId": "U11",
+    "subtopicCode": "11.1 SDLC Models",
+    "question": "Which one of the following is not a phase of Prototyping Model?",
+    "options": [
+      "Quick Design",
+      "Coding",
+      "Prototype Refinement",
+      "Engineer Product"
+    ],
+    "correctIndex": 1,
+    "explanation": "In the Prototyping model, Quick Design leads to Building/Refining the Prototype and Engineering the Product rather than a standalone 'Coding' phase.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-life-cycle-models/"
+  },
+  {
+    "id": "SF_W4_196",
+    "unitId": "U11",
+    "subtopicCode": "11.1 SDLC Models",
+    "question": "Which of the following statements regarding Build & Fix Model is wrong?",
+    "options": [
+      "No room for structured design",
+      "Code soon becomes unfixable & unchangeable",
+      "Maintenance is practically not possible",
+      "It scales up well to large projects"
+    ],
+    "correctIndex": 3,
+    "explanation": "Build & Fix completely fails to scale to large projects because unstructured code quickly becomes unmaintainable.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-life-cycle-models/"
+  },
+  {
+    "id": "SF_W4_197",
+    "unitId": "U11",
+    "subtopicCode": "11.1 SDLC Models",
+    "question": "RAD Model has",
+    "options": [
+      "2 phases",
+      "3 phase",
+      "5 phases",
+      "6 phases"
+    ],
+    "correctIndex": 2,
+    "explanation": "The classic RAD model comprises five phases: business modeling, data modeling, process modeling, application generation, and testing/turnover.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-life-cycle-models/"
+  },
+  {
+    "id": "SF_W4_198",
+    "unitId": "U11",
+    "subtopicCode": "11.1 SDLC Models",
+    "question": "What is the major drawback of using RAD Model?",
+    "options": [
+      "Highly specialized & skilled developers/designers are required",
+      "Increases reusability of components",
+      "Encourages customer/client feedback",
+      "Increases reusability of components, Highly specialized & skilled developers/designers are required"
+    ],
+    "correctIndex": 0,
+    "explanation": "RAD relies heavily on highly skilled developers and designers to deliver rapid iterations successfully.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-life-cycle-models/"
+  },
+  {
+    "id": "SF_W4_199",
+    "unitId": "U11",
+    "subtopicCode": "11.1 SDLC Models",
+    "question": "SDLC stands for",
+    "options": [
+      "Software Development Life Cycle",
+      "System Development Life cycle",
+      "Software Design Life Cycle",
+      "System Design Life Cycle"
+    ],
+    "correctIndex": 0,
+    "explanation": "SDLC stands for Software Development Life Cycle, covering planning through maintenance.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-life-cycle-models/"
+  },
+  {
+    "id": "SF_W4_200",
+    "unitId": "U11",
+    "subtopicCode": "11.1 SDLC Models",
+    "question": "Which model can be selected if user is involved in all the phases of SDLC?",
+    "options": [
+      "Waterfall Model",
+      "Prototyping Model",
+      "RAD Model",
+      "both Prototyping Model & RAD Model"
+    ],
+    "correctIndex": 2,
+    "explanation": "The RAD model actively involves the customer/user across all phases for continuous feedback and rapid delivery.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-life-cycle-models/"
+  },
+  {
+    "id": "SF_W4_201",
+    "unitId": "U11",
+    "subtopicCode": "11.1 Agile Development",
+    "question": "Select the option that suits the Manifesto for Agile Software Development",
+    "options": [
+      "Individuals and interactions",
+      "Working software",
+      "Customer collaboration",
+      "All of the mentioned"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Agile Manifesto values individuals and interactions, working software, customer collaboration, and responding to change.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-agile-software-development/"
+  },
+  {
+    "id": "SF_W4_202",
+    "unitId": "U11",
+    "subtopicCode": "11.1 Agile Development",
+    "question": "Agile Software Development is based on",
+    "options": [
+      "Incremental Development",
+      "Iterative Development",
+      "Linear Development",
+      "Both Incremental and Iterative Development"
+    ],
+    "correctIndex": 3,
+    "explanation": "Agile delivers software in short iterative cycles that produce incremental working product releases.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-agile-software-development/"
+  },
+  {
+    "id": "SF_W4_203",
+    "unitId": "U11",
+    "subtopicCode": "11.1 Agile Development",
+    "question": "Which on of the following is not an agile method?",
+    "options": [
+      "XP",
+      "4GT",
+      "AUP",
+      "All of the mentioned"
+    ],
+    "correctIndex": 1,
+    "explanation": "XP and Agile Unified Process (AUP) are agile methods, whereas Fourth Generation Techniques (4GT) is not.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-agile-software-development/"
+  },
+  {
+    "id": "SF_W4_204",
+    "unitId": "U11",
+    "subtopicCode": "11.1 Agile Development",
+    "question": "How is plan driven development different from agile development ?",
+    "options": [
+      "Outputs are decided through a process of negotiation during the software development process",
+      "Specification, design, implementation and testing are interleaved",
+      "Iteration occurs within activities",
+      "All of the mentioned"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unlike plan-driven processes, agile development negotiates outputs continuously and interleaves specification, design, coding, and testing iteratively.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-agile-software-development/"
+  },
+  {
+    "id": "SF_W4_205",
+    "unitId": "U11",
+    "subtopicCode": "11.1 Agile Development",
+    "question": "How many phases are there in Scrum ?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Scrum is an agile method which means it does not have phases"
+    ],
+    "correctIndex": 1,
+    "explanation": "Scrum organizes work into three broad phases: outline planning/architectural design, sprint cycles, and project closure.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-agile-software-development/"
+  },
+  {
+    "id": "SF_W4_206",
+    "unitId": "U11",
+    "subtopicCode": "11.1 Agile Development",
+    "question": "Which of the following does not apply to agility to a software process?",
+    "options": [
+      "Uses incremental product delivery strategy",
+      "Only essential work products are produced",
+      "Eliminate the use of project planning and testing",
+      "All of the mentioned"
+    ],
+    "correctIndex": 2,
+    "explanation": "Agile processes still perform lightweight adaptive planning and continuous testing rather than eliminating them.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-agile-software-development/"
+  },
+  {
+    "id": "SF_W4_207",
+    "unitId": "U11",
+    "subtopicCode": "11.1 Agile Development",
+    "question": "Which three framework activities are present in Adaptive Software Development(ASD) ?",
+    "options": [
+      "analysis, design, coding",
+      "requirements gathering, adaptive cycle planning, iterative development",
+      "speculation, collaboration, learning",
+      "all of the mentioned"
+    ],
+    "correctIndex": 2,
+    "explanation": "Adaptive Software Development (ASD) cycles through three phases: speculation, collaboration, and learning.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-agile-software-development/"
+  },
+  {
+    "id": "SF_W4_208",
+    "unitId": "U11",
+    "subtopicCode": "11.3 SRS Documentation",
+    "question": "Which of the following property does not correspond to a good Software Requirements Specification (SRS) ?",
+    "options": [
+      "Verifiable",
+      "Ambiguous",
+      "Complete",
+      "Traceable"
+    ],
+    "correctIndex": 1,
+    "explanation": "A good SRS must be unambiguous, verifiable, complete, consistent, and traceable.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-requirement-documentation/"
+  },
+  {
+    "id": "SF_W4_209",
+    "unitId": "U11",
+    "subtopicCode": "11.3 SRS Documentation",
+    "question": "Which of the following property of SRS is depicted by the statement : “Conformity to a standard is maintained” ?",
+    "options": [
+      "Correct",
+      "Complete",
+      "Consistent",
+      "Modifiable"
+    ],
+    "correctIndex": 0,
+    "explanation": "Conformity to specified standards and accurate representation of every true requirement defines SRS correctness.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-requirement-documentation/"
+  },
+  {
+    "id": "SF_W4_210",
+    "unitId": "U11",
+    "subtopicCode": "11.3 SRS Documentation",
+    "question": "The SRS is said to be consistent if and only if",
+    "options": [
+      "its structure and style are such that any changes to the requirements can be made easily while retaining the style and structure",
+      "every requirement stated therein is one that the software shall meet",
+      "every requirement stated therein is verifiable",
+      "no subset of individual requirements described in it conflict with each other"
+    ],
+    "correctIndex": 3,
+    "explanation": "Consistency means no requirements in the SRS contradict one another.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-requirement-documentation/"
+  },
+  {
+    "id": "SF_W4_211",
+    "unitId": "U11",
+    "subtopicCode": "11.3 SRS Documentation",
+    "question": "Which of the following statements about SRS is/are true ?\n   i. SRS is written by customer\n   ii. SRS is written by a developer\n   iii. SRS serves as a contract between customer and developer",
+    "options": [
+      "Only i is true",
+      "Both ii and iii are true",
+      "All are true",
+      "None of the mentioned"
+    ],
+    "correctIndex": 1,
+    "explanation": "The SRS is authored by the developer/analyst team after elicitation and acts as a formal agreement with the customer.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-requirement-documentation/"
+  },
+  {
+    "id": "SF_W4_212",
+    "unitId": "U11",
+    "subtopicCode": "11.3 SRS Documentation",
+    "question": "The SRS document is also known as _____________ specification.",
+    "options": [
+      "black-box",
+      "white-box",
+      "grey-box",
+      "none of the mentioned"
+    ],
+    "correctIndex": 0,
+    "explanation": "An SRS treats the system as a black box, specifying externally observable inputs, outputs, and behavior without internal design.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-requirement-documentation/"
+  },
+  {
+    "id": "SF_W4_213",
+    "unitId": "U11",
+    "subtopicCode": "11.3 SRS Documentation",
+    "question": "Which of the following is included in SRS ?",
+    "options": [
+      "Cost",
+      "Design Constraints",
+      "Staffing",
+      "Delivery Schedule"
+    ],
+    "correctIndex": 1,
+    "explanation": "Design constraints (such as standards or hardware limits) belong in the SRS, whereas cost, staffing, and schedules belong in project plans.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-requirement-documentation/"
+  },
+  {
+    "id": "SF_W4_214",
+    "unitId": "U11",
+    "subtopicCode": "11.3 SRS Documentation",
+    "question": "Which of the following is not included in SRS ?",
+    "options": [
+      "Performance",
+      "Functionality",
+      "Design solutions",
+      "External Interfaces"
+    ],
+    "correctIndex": 2,
+    "explanation": "The SRS states what the system must do (functionality, performance, interfaces) without prescribing internal design solutions.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-requirement-documentation/"
+  },
+  {
+    "id": "SF_W4_215",
+    "unitId": "U11",
+    "subtopicCode": "11.3 SRS Documentation",
+    "question": "Arrange the given sequence to form a SRS Prototype outline as per IEEE SRS Standard.\n   i. General description\n   ii. Introduction\n   iii. Index\n   iv. Appendices\n   v. Specific Requirements",
+    "options": [
+      "iii, i, ii,v, iv",
+      "iii, ii, i, v, iv",
+      "ii, i, v, iv, iii",
+      "iii, i, ii"
+    ],
+    "correctIndex": 2,
+    "explanation": "The IEEE 830 SRS outline follows: Introduction, General Description, Specific Requirements, Appendices, and Index.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-requirement-documentation/"
+  },
+  {
+    "id": "SF_W4_216",
+    "unitId": "U11",
+    "subtopicCode": "11.3 SRS Documentation",
+    "question": "Consider the following Statement: “The output of a program shall be given within 10 secs of event X 10% of the time.”What characteristic of SRS is being depicted here ?",
+    "options": [
+      "Consistent",
+      "Verifiable",
+      "Non-verifiable",
+      "Correct"
+    ],
+    "correctIndex": 1,
+    "explanation": "The measurable time bound (10 seconds) and probability threshold (10%) make the requirement objectively testable and verifiable.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-requirement-documentation/"
+  },
+  {
+    "id": "SF_W4_217",
+    "unitId": "U11",
+    "subtopicCode": "11.3 SRS Documentation",
+    "question": "Consider the following Statement: “The data set will contain an end of file character.”What characteristic of SRS is being depicted here ?",
+    "options": [
+      "Consistent",
+      "Non-verifiable",
+      "Correct",
+      "Ambiguous"
+    ],
+    "correctIndex": 3,
+    "explanation": "Without specifying which character represents EOF or where it occurs, the statement admits multiple interpretations and is ambiguous.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-requirement-documentation/"
+  },
+  {
+    "id": "SF_W4_218",
+    "unitId": "U11",
+    "subtopicCode": "11.3 SRS Documentation",
+    "question": "Consider the following Statement: “The product should have a good human interface.”What characteristic of SRS is being depicted here ?",
+    "options": [
+      "Consistent",
+      "Non-Verifiable",
+      "Correct",
+      "Ambiguous"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because 'good human interface' has no objective acceptance criteria, there is no finite test to verify it.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-requirement-documentation/"
+  },
+  {
+    "id": "SF_W4_219",
+    "unitId": "U11",
+    "subtopicCode": "11.4 Modularity & Design",
+    "question": "Java packages and Fortran subroutine are examples of__________",
+    "options": [
+      "Functions",
+      "Modules",
+      "Classes",
+      "Sub procedures"
+    ],
+    "correctIndex": 1,
+    "explanation": "Packages and subroutines encapsulate related code into reusable modular units.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-modularity-software-design/"
+  },
+  {
+    "id": "SF_W4_220",
+    "unitId": "U11",
+    "subtopicCode": "11.4 Modularity & Design",
+    "question": "Which of the property of software modularity is incorrect with respect to benefits software modularity?",
+    "options": [
+      "Modules are robust",
+      "Module can use other modules",
+      "Modules Can be separately compiled and stored in a library",
+      "Modules are mostly dependent"
+    ],
+    "correctIndex": 3,
+    "explanation": "Good modular design minimizes inter-module dependency (low coupling) rather than making modules mostly dependent.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-modularity-software-design/"
+  },
+  {
+    "id": "SF_W4_221",
+    "unitId": "U11",
+    "subtopicCode": "11.4 Modularity & Design",
+    "question": "_______________ is a measure of the degree of interdependence between modules.",
+    "options": [
+      "Cohesion",
+      "Coupling",
+      "None of the mentioned",
+      "All of the mentioned"
+    ],
+    "correctIndex": 1,
+    "explanation": "Coupling quantifies how strongly one software module relies on or interacts with another module.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-modularity-software-design/"
+  },
+  {
+    "id": "SF_W4_222",
+    "unitId": "U11",
+    "subtopicCode": "11.4 Modularity & Design",
+    "question": "Which of the following is the best type of module coupling?",
+    "options": [
+      "Control Coupling",
+      "Stamp Coupling",
+      "Data Coupling",
+      "Content Coupling"
+    ],
+    "correctIndex": 2,
+    "explanation": "Data coupling passes only necessary primitive/simple parameters between modules, yielding the lowest coupling among these options.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-modularity-software-design/"
+  },
+  {
+    "id": "SF_W4_223",
+    "unitId": "U11",
+    "subtopicCode": "11.4 Modularity & Design",
+    "question": "Which of the following is the worst type of module coupling?",
+    "options": [
+      "Control Coupling",
+      "Stamp Coupling",
+      "External Coupling",
+      "Content Coupling"
+    ],
+    "correctIndex": 3,
+    "explanation": "Content coupling occurs when one module directly modifies or jumps into the internal data or code of another module.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-modularity-software-design/"
+  },
+  {
+    "id": "SF_W4_224",
+    "unitId": "U11",
+    "subtopicCode": "11.4 Modularity & Design",
+    "question": "Which of the following is the worst type of module cohesion?",
+    "options": [
+      "Logical Cohesion",
+      "Temporal Cohesion",
+      "Functional Cohesion",
+      "Coincidental Cohesion"
+    ],
+    "correctIndex": 3,
+    "explanation": "Coincidental cohesion groups unrelated tasks together arbitrarily, representing the weakest cohesion.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-modularity-software-design/"
+  },
+  {
+    "id": "SF_W4_225",
+    "unitId": "U11",
+    "subtopicCode": "11.4 Modularity & Design",
+    "question": "Which of the following is the best type of module cohesion?",
+    "options": [
+      "Functional Cohesion",
+      "Temporal Cohesion",
+      "Functional Cohesion",
+      "Sequential Cohesion"
+    ],
+    "correctIndex": 0,
+    "explanation": "Functional cohesion means every element in a module contributes to a single well-defined task.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-modularity-software-design/"
+  },
+  {
+    "id": "SF_W4_226",
+    "unitId": "U11",
+    "subtopicCode": "11.4 Modularity & Design",
+    "question": "In what type of coupling, the complete data structure is passed from one module to another?",
+    "options": [
+      "Control Coupling",
+      "Stamp Coupling",
+      "External Coupling",
+      "Content Coupling"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stamp coupling occurs when modules share a composite data structure even if the callee only uses part of it.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-modularity-software-design/"
+  },
+  {
+    "id": "SF_W4_227",
+    "unitId": "U11",
+    "subtopicCode": "11.4 Modularity & Design",
+    "question": "If all tasks must be executed in the same time-span, what type of cohesion is being exhibited?",
+    "options": [
+      "Functional Cohesion",
+      "Temporal Cohesion",
+      "Functional Cohesion",
+      "Sequential Cohesion"
+    ],
+    "correctIndex": 1,
+    "explanation": "Temporal cohesion groups operations solely because they execute during the same time period, such as system initialization.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-modularity-software-design/"
+  },
+  {
+    "id": "SF_W4_228",
+    "unitId": "U11",
+    "subtopicCode": "11.5 Software Testing",
+    "question": "Which of the following term describes testing?",
+    "options": [
+      "Finding broken code",
+      "Evaluating deliverable to find errors",
+      "A stage of all projects",
+      "None of the mentioned"
+    ],
+    "correctIndex": 1,
+    "explanation": "Software testing systematically evaluates a work product or executable deliverable to uncover defects and verify behavior.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-testing-techniques-1/"
+  },
+  {
+    "id": "SF_W4_229",
+    "unitId": "U11",
+    "subtopicCode": "11.5 Software Testing",
+    "question": "What is Cyclomatic complexity?",
+    "options": [
+      "Black box testing",
+      "White box testing",
+      "Yellow box testing",
+      "Green box testing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cyclomatic complexity is a white-box metric computed from the source code's control-flow graph to guide basis-path testing.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-testing-techniques-1/"
+  },
+  {
+    "id": "SF_W4_230",
+    "unitId": "U11",
+    "subtopicCode": "11.5 Software Testing",
+    "question": "Lower and upper limits are present in which chart?",
+    "options": [
+      "Run chart",
+      "Bar chart",
+      "Control chart",
+      "None of the mentioned"
+    ],
+    "correctIndex": 2,
+    "explanation": "Statistical process control charts plot upper and lower control limits around a central mean to detect process anomalies.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-testing-techniques-1/"
+  },
+  {
+    "id": "SF_W4_231",
+    "unitId": "U11",
+    "subtopicCode": "11.5 Software Testing",
+    "question": "Maintenance testing is performed using which methodology?",
+    "options": [
+      "Retesting",
+      "Sanity testing",
+      "Breadth test and depth test",
+      "Confirmation testing"
+    ],
+    "correctIndex": 2,
+    "explanation": "Maintenance testing combines breadth tests (overall system functionality) and depth tests (areas affected by the change).",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-testing-techniques-1/"
+  },
+  {
+    "id": "SF_W4_232",
+    "unitId": "U11",
+    "subtopicCode": "11.5 Software Testing",
+    "question": "White Box techniques are also classified as",
+    "options": [
+      "Design based testing",
+      "Structural testing",
+      "Error guessing technique",
+      "None of the mentioned"
+    ],
+    "correctIndex": 1,
+    "explanation": "White-box testing is also called structural testing because test cases are derived from internal code structure.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-testing-techniques-1/"
+  },
+  {
+    "id": "SF_W4_233",
+    "unitId": "U11",
+    "subtopicCode": "11.5 Software Testing",
+    "question": "Exhaustive testing is",
+    "options": [
+      "always possible",
+      "practically possible",
+      "impractical but possible",
+      "impractical and impossible"
+    ],
+    "correctIndex": 2,
+    "explanation": "Testing every possible input and execution path is theoretically conceivable for small finite domains but completely impractical in real software.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-testing-techniques-1/"
+  },
+  {
+    "id": "SF_W4_234",
+    "unitId": "U11",
+    "subtopicCode": "11.5 Software Testing",
+    "question": "Which of the following is/are White box technique?",
+    "options": [
+      "Statement Testing",
+      "Decision Testing",
+      "Condition Coverage",
+      "All of the mentioned"
+    ],
+    "correctIndex": 3,
+    "explanation": "Statement coverage, decision/branch coverage, and condition coverage are all code-structure-based white-box techniques.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-testing-techniques-1/"
+  },
+  {
+    "id": "SF_W4_235",
+    "unitId": "U11",
+    "subtopicCode": "11.5 Software Testing",
+    "question": "What are the various Testing Levels?",
+    "options": [
+      "Unit Testing",
+      "System Testing",
+      "Integration Testing",
+      "All of the mentioned"
+    ],
+    "correctIndex": 3,
+    "explanation": "Unit, integration, system (and acceptance) testing represent the standard hierarchical levels of software testing.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-testing-techniques-1/"
+  },
+  {
+    "id": "SF_W4_236",
+    "unitId": "U11",
+    "subtopicCode": "11.5 Software Testing",
+    "question": "Boundary value analysis belong to?",
+    "options": [
+      "White Box Testing",
+      "Black Box Testing",
+      "White Box & Black Box Testing",
+      "None of the mentioned"
+    ],
+    "correctIndex": 1,
+    "explanation": "Boundary value analysis designs test cases at input domain edges using external specifications, making it a black-box technique.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-testing-techniques-1/"
+  },
+  {
+    "id": "SF_W4_237",
+    "unitId": "U11",
+    "subtopicCode": "11.5 Software Testing",
+    "question": "Alpha testing is done at",
+    "options": [
+      "Developer’s end",
+      "User’s end",
+      "Developer’s & User’s end",
+      "None of the mentioned"
+    ],
+    "correctIndex": 0,
+    "explanation": "Alpha testing is conducted in a controlled environment at the developer's site before external beta release.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-testing-techniques-1/"
+  },
+  {
+    "id": "SF_W4_238",
+    "unitId": "U11",
+    "subtopicCode": "11.6 Software Maintenance",
+    "question": "Software Maintenance includes",
+    "options": [
+      "Error corrections",
+      "Enhancements of capabilities",
+      "Deletion of obsolete capabilities",
+      "All of the mentioned"
+    ],
+    "correctIndex": 3,
+    "explanation": "Post-delivery software maintenance covers bug fixes, feature enhancements, adaptation, and removal of obsolete functionality.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-maintenance-1/"
+  },
+  {
+    "id": "SF_W4_239",
+    "unitId": "U11",
+    "subtopicCode": "11.6 Software Maintenance",
+    "question": "Maintenance is classified into how many categories ?",
+    "options": [
+      "two",
+      "three",
+      "four",
+      "five"
+    ],
+    "correctIndex": 2,
+    "explanation": "Software maintenance is classified into four standard categories: corrective, adaptive, perfective, and preventive.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-maintenance-1/"
+  },
+  {
+    "id": "SF_W4_240",
+    "unitId": "U11",
+    "subtopicCode": "11.6 Software Maintenance",
+    "question": "The modification of the software to match changes in the ever changing environment, falls under which category of software maintenance?",
+    "options": [
+      "Corrective",
+      "Adaptive",
+      "Perfective",
+      "Preventive"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adaptive maintenance updates software to stay compatible with changes in operating systems, hardware, or external environments.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-maintenance-1/"
+  },
+  {
+    "id": "SF_W4_241",
+    "unitId": "U11",
+    "subtopicCode": "11.6 Software Maintenance",
+    "question": "How many phases are there in Taute Maintenance Model?",
+    "options": [
+      "six",
+      "seven",
+      "eight",
+      "nine"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Taute Maintenance Model defines eight sequential phases from change request through release.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-maintenance-1/"
+  },
+  {
+    "id": "SF_W4_242",
+    "unitId": "U11",
+    "subtopicCode": "11.6 Software Maintenance",
+    "question": "What type of software testing is generally used in Software Maintenance?",
+    "options": [
+      "Regression Testing",
+      "System Testing",
+      "Integration Testing",
+      "Unit Testing"
+    ],
+    "correctIndex": 0,
+    "explanation": "Regression testing verifies that maintenance modifications have not broken existing functionality.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-maintenance-1/"
+  },
+  {
+    "id": "SF_W4_243",
+    "unitId": "U11",
+    "subtopicCode": "11.6 Software Maintenance",
+    "question": "Selective retest techniques may be more economical than the “retest-all”technique.How many selective retest techniques are there?",
+    "options": [
+      "two",
+      "three",
+      "four",
+      "five"
+    ],
+    "correctIndex": 1,
+    "explanation": "Selective retest techniques are grouped into three categories: coverage, minimization, and safe techniques.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-maintenance-1/"
+  },
+  {
+    "id": "SF_W4_244",
+    "unitId": "U11",
+    "subtopicCode": "11.6 Software Maintenance",
+    "question": "Which selective retest technique selects every test case that causes a modified program to produce a different output than its original version?",
+    "options": [
+      "Coverage",
+      "Minimization",
+      "Safe",
+      "Maximization"
+    ],
+    "correctIndex": 2,
+    "explanation": "A safe regression test selection technique guarantees inclusion of all tests capable of exposing modified behavior.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-maintenance-1/"
+  },
+  {
+    "id": "SF_W4_245",
+    "unitId": "U11",
+    "subtopicCode": "11.6 Software Maintenance",
+    "question": "______________ measures the ability of a regression test selection technique to handle realistic applications.",
+    "options": [
+      "Efficiency",
+      "Precision",
+      "Generality",
+      "Inclusiveness"
+    ],
+    "correctIndex": 2,
+    "explanation": "Generality evaluates how broadly a regression test selection method applies to real-world, complex software systems.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-maintenance-1/"
+  },
+  {
+    "id": "SF_W4_246",
+    "unitId": "U11",
+    "subtopicCode": "11.6 Software Maintenance",
+    "question": "Which regression test selection technique exposes faults caused by modifications?",
+    "options": [
+      "Efficiency",
+      "Precision",
+      "Generality",
+      "Inclusiveness"
+    ],
+    "correctIndex": 3,
+    "explanation": "Inclusiveness measures the extent to which a selection technique chooses modification-revealing tests that expose faults.",
+    "sourceUrl": "https://www.sanfoundry.com/software-engg-mcqs-software-maintenance-1/"
   }
 ]
