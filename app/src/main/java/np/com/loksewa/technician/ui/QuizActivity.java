@@ -485,9 +485,9 @@ public class QuizActivity extends AppCompatActivity {
         BottomSheetDialog sheet = new BottomSheetDialog(this);
         View view = LayoutInflater.from(this).inflate(R.layout.sheet_exit_session, null);
         sheet.setContentView(view);
-        if (sheet.getWindow() != null) {
-            sheet.getWindow().findViewById(com.google.android.material.R.id.design_bottom_sheet)
-                    .setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
+        View bsContainer = sheet.findViewById(com.google.android.material.R.id.design_bottom_sheet);
+        if (bsContainer != null) {
+            bsContainer.setBackground(new ColorDrawable(Color.TRANSPARENT));
         }
 
         int total = questions.size();
@@ -564,9 +564,9 @@ public class QuizActivity extends AppCompatActivity {
         BottomSheetDialog sheet = new BottomSheetDialog(this);
         View view = LayoutInflater.from(this).inflate(R.layout.sheet_question_grid, null);
         sheet.setContentView(view);
-        if (sheet.getWindow() != null) {
-            sheet.getWindow().findViewById(com.google.android.material.R.id.design_bottom_sheet)
-                    .setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
+        View bsContainer = sheet.findViewById(com.google.android.material.R.id.design_bottom_sheet);
+        if (bsContainer != null) {
+            bsContainer.setBackground(new ColorDrawable(Color.TRANSPARENT));
         }
 
         TextView tvSummary = view.findViewById(R.id.tvGridSummary);
