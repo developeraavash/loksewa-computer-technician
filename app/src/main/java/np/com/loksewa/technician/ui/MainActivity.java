@@ -349,13 +349,13 @@ public class MainActivity extends AppCompatActivity {
             int qCount = unitQuestions.size();
             if (qCount > 0) {
                 tvCountPill.setText(qCount + " MCQs");
-                tvCountPill.setBackgroundColor(getColor(R.color.emerald_light));
+                tvCountPill.setBackgroundResource(R.drawable.bg_pill_emerald);
                 tvCountPill.setTextColor(getColor(R.color.emerald));
                 btnPractice.setAlpha(1.0f);
                 btnPractice.setText("Practice →");
             } else {
                 tvCountPill.setText("Syncing Soon");
-                tvCountPill.setBackgroundColor(getColor(R.color.amber_light));
+                tvCountPill.setBackgroundResource(R.drawable.bg_pill_amber);
                 tvCountPill.setTextColor(getColor(R.color.amber));
                 btnPractice.setAlpha(0.6f);
                 btnPractice.setText("0 Qs");

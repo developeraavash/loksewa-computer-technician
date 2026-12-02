@@ -2,26 +2,33 @@ package np.com.loksewa.technician.ui;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.LayoutInflater;
+import android.view.View;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
-import com.google.android.material.card.MaterialCardView;
+import com.google.android.material.chip.ChipGroup;
 import java.util.List;
 import java.util.Locale;
 import np.com.loksewa.technician.R;
 import np.com.loksewa.technician.data.ExamSessionStore;
 import np.com.loksewa.technician.data.ProgressRepository;
+import np.com.loksewa.technician.data.SupabaseSyncClient;
 import np.com.loksewa.technician.model.McqQuestion;
 
 public class ResultActivity extends AppCompatActivity {
+    private List<McqQuestion> questions;
+    private int[] choices;
+    private LinearLayout reviewContainer;
+    private int currentFilter = 0; // 0 = All, 1 = Wrong, 2 = Skipped, 3 = Correct
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_result);
 
-        List<McqQuestion> questions = ExamSessionStore.getActiveQuestions();
-        int[] choices = ExamSessionStore.getUserChoices();
+        questions = ExamSessionStore.getActiveQuestions();
+        choices = ExamSessionStore.getUserChoices();
         if (questions == null || questions.isEmpty()) {
             finish();
             return;
@@ -42,18 +49,17 @@ public class ResultActivity extends AppCompatActivity {
             }
         }
 
-        // Exact PSC Paper I formula: +2 marks per right answer, -20% (-0.40) per wrong answer, 0 for skipped
         double positiveMarks = correct * 2.0;
         double negativeMarks = wrong * 0.40;
         double netMarks = Math.max(0.0, positiveMarks - negativeMarks);
         double maxMarks = questions.size() * 2.0;
-        double passThreshold = maxMarks * 0.40; // 40 out of 100
+        double passThreshold = maxMarks * 0.40;
         boolean passed = netMarks >= passThreshold;
 
         if (ExamSessionStore.isMockExamMode()) {
             double normalized100 = (netMarks / maxMarks) * 100.0;
             new ProgressRepository(this).recordMockScore(normalized100);
-            new np.com.loksewa.technician.data.SupabaseSyncClient(this)
+            new SupabaseSyncClient(this)
                     .recordMockAttemptAsync(normalized100, correct, wrong, skipped);
         }
 
@@ -63,20 +69,21 @@ public class ResultActivity extends AppCompatActivity {
         TextView tvCorrect = findViewById(R.id.tvCountCorrect);
         TextView tvWrong = findViewById(R.id.tvCountWrong);
         TextView tvSkipped = findViewById(R.id.tvCountSkipped);
+        reviewContainer = findViewById(R.id.containerReviewItems);
 
-        tvPassBadge.setText(passed ? "PASSED · उत्तीर्ण" : "NEEDS PRACTICE · अनुत्तीर्ण");
-        tvPassBadge.setBackgroundColor(getColor(passed ? R.color.emerald : R.color.crimson));
+        tvPassBadge.setText(passed ? "✓ PASSED · उत्तीर्ण" : "NEEDS PRACTICE · अनुत्तीर्ण");
+        tvPassBadge.setBackgroundResource(passed ? R.drawable.bg_pill_emerald_solid : R.drawable.bg_pill_crimson_solid);
 
         tvFinalScore.setText(String.format(Locale.US, "%.2f / %.0f", netMarks, maxMarks));
         tvScoreSubtext.setText(String.format(
                 Locale.US,
-                "%s · Pass Mark: %.1f · PSC -20%% (-0.40) Negative Marking",
+                "%s · Pass Mark: %.1f · PSC -20%% (-0.40) Neg. Marking",
                 ExamSessionStore.getSessionTitle(),
                 passThreshold));
 
-        tvCorrect.setText(String.format(Locale.US, "Correct: %d\n(+%.1f)", correct, positiveMarks));
-        tvWrong.setText(String.format(Locale.US, "Wrong: %d\n(-%.2f)", wrong, negativeMarks));
-        tvSkipped.setText(String.format(Locale.US, "Skipped: %d\n(0.00)", skipped));
+        tvCorrect.setText(String.format(Locale.US, "✓ %d Correct\n(+%.1f)", correct, positiveMarks));
+        tvWrong.setText(String.format(Locale.US, "✗ %d Wrong\n(-%.2f)", wrong, negativeMarks));
+        tvSkipped.setText(String.format(Locale.US, "— %d Skipped\n(0.00)", skipped));
 
         findViewById(R.id.btnBackHome).setOnClickListener(v -> finish());
         findViewById(R.id.btnRetakeQuiz).setOnClickListener(v -> {
@@ -85,54 +92,85 @@ public class ResultActivity extends AppCompatActivity {
             finish();
         });
 
-        LinearLayout reviewContainer = findViewById(R.id.containerReviewItems);
-        float density = getResources().getDisplayMetrics().density;
-        int pad = Math.round(14 * density);
+        ChipGroup chipGroup = findViewById(R.id.chipGroupReviewFilter);
+        chipGroup.setOnCheckedStateChangeListener((group, checkedIds) -> {
+            if (checkedIds.contains(R.id.chipRevWrong)) {
+                currentFilter = 1;
+            } else if (checkedIds.contains(R.id.chipRevSkipped)) {
+                currentFilter = 2;
+            } else if (checkedIds.contains(R.id.chipRevCorrect)) {
+                currentFilter = 3;
+            } else {
+                currentFilter = 0;
+            }
+            renderReviewCards();
+        });
+
+        renderReviewCards();
+    }
+
+    private void renderReviewCards() {
+        reviewContainer.removeAllViews();
+        LayoutInflater inflater = LayoutInflater.from(this);
 
         for (int i = 0; i < questions.size(); i++) {
             McqQuestion q = questions.get(i);
             int userChoice = choices[i];
+            boolean isSkipped = userChoice == -1;
+            boolean isCorrect = userChoice == q.getCorrectIndex();
 
-            MaterialCardView card = new MaterialCardView(this);
-            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
-                    LinearLayout.LayoutParams.MATCH_PARENT,
-                    LinearLayout.LayoutParams.WRAP_CONTENT);
-            lp.topMargin = Math.round(10 * density);
-            card.setLayoutParams(lp);
-            card.setRadius(12 * density);
-            card.setCardBackgroundColor(getColor(R.color.card_white));
+            if (currentFilter == 1 && (isSkipped || isCorrect)) continue;
+            if (currentFilter == 2 && !isSkipped) continue;
+            if (currentFilter == 3 && !isCorrect) continue;
 
-            LinearLayout inner = new LinearLayout(this);
-            inner.setOrientation(LinearLayout.VERTICAL);
-            inner.setPadding(pad, pad, pad, pad);
+            View card = inflater.inflate(R.layout.item_review_card, reviewContainer, false);
+            TextView tvQNum = card.findViewById(R.id.tvReviewQNum);
+            TextView tvSubtopic = card.findViewById(R.id.tvReviewSubtopic);
+            TextView tvVerdictPill = card.findViewById(R.id.tvReviewVerdictPill);
+            TextView tvQuestion = card.findViewById(R.id.tvReviewQuestion);
+            TextView tvUserAns = card.findViewById(R.id.tvReviewUserAnswer);
+            TextView tvCorrectAns = card.findViewById(R.id.tvReviewCorrectAnswer);
+            TextView tvExp = card.findViewById(R.id.tvReviewExplanation);
 
-            TextView qTitle = new TextView(this);
-            qTitle.setText("Q" + (i + 1) + " [" + q.getSubtopicCode() + "]: " + q.getQuestion());
-            qTitle.setTextColor(getColor(R.color.text_primary));
-            qTitle.setTextSize(14f);
-            qTitle.setTypeface(qTitle.getTypeface(), android.graphics.Typeface.BOLD);
-            inner.addView(qTitle);
+            tvQNum.setText("Q. " + (i + 1));
+            tvSubtopic.setText(q.getSubtopicCode());
+            tvQuestion.setText(QuizActivity.cleanDisplayString(q.getQuestion()));
 
-            TextView ansLine = new TextView(this);
-            String userText = userChoice == -1
-                    ? "Skipped (0.0)"
-                    : ((char) ('A' + userChoice)) + ". " + q.getOptions()[userChoice];
-            String correctText = q.getCorrectLetter() + ". " + q.getOptions()[q.getCorrectIndex()];
-            ansLine.setPadding(0, Math.round(6 * density), 0, 0);
-            ansLine.setText("Your Answer: " + userText + "\nCorrect Answer: " + correctText);
-            ansLine.setTextColor(getColor(
-                    userChoice == q.getCorrectIndex() ? R.color.emerald : R.color.crimson));
-            ansLine.setTextSize(12.5f);
-            inner.addView(ansLine);
+            if (isCorrect) {
+                tvVerdictPill.setText("✓ +2.00");
+                tvVerdictPill.setBackgroundResource(R.drawable.bg_pill_emerald);
+                tvVerdictPill.setTextColor(getColor(R.color.emerald));
+                tvUserAns.setVisibility(View.GONE);
+            } else if (isSkipped) {
+                tvVerdictPill.setText("Skipped · 0.00");
+                tvVerdictPill.setBackgroundResource(R.drawable.bg_pill_amber);
+                tvVerdictPill.setTextColor(getColor(R.color.amber));
+                tvUserAns.setVisibility(View.VISIBLE);
+                tvUserAns.setBackgroundResource(R.drawable.bg_code_box);
+                tvUserAns.setTextColor(getColor(R.color.text_muted));
+                tvUserAns.setText("— Not Answered (0.00 Marks)");
+            } else {
+                tvVerdictPill.setText("✗ -0.40");
+                tvVerdictPill.setBackgroundResource(R.drawable.bg_pill_crimson);
+                tvVerdictPill.setTextColor(getColor(R.color.crimson));
+                tvUserAns.setVisibility(View.VISIBLE);
+                tvUserAns.setBackgroundResource(R.drawable.bg_option_wrong);
+                tvUserAns.setTextColor(getColor(R.color.crimson_dark));
+                char uLet = (char) ('A' + userChoice);
+                tvUserAns.setText("✗ Your Pick: " + uLet + ".  " + QuizActivity.cleanDisplayString(q.getOptions()[userChoice]));
+            }
 
-            TextView expLine = new TextView(this);
-            expLine.setPadding(0, Math.round(6 * density), 0, 0);
-            expLine.setText("Explanation: " + q.getExplanation());
-            expLine.setTextColor(getColor(R.color.text_secondary));
-            expLine.setTextSize(12.5f);
-            inner.addView(expLine);
+            tvCorrectAns.setText("✓ Correct Answer: " + q.getCorrectLetter() + ".  "
+                    + QuizActivity.cleanDisplayString(q.getOptions()[q.getCorrectIndex()]));
 
-            card.addView(inner);
+            String exp = q.getExplanation();
+            if (exp != null && !exp.trim().isEmpty()) {
+                tvExp.setVisibility(View.VISIBLE);
+                tvExp.setText("💡 " + exp.trim());
+            } else {
+                tvExp.setVisibility(View.GONE);
+            }
+
             reviewContainer.addView(card);
         }
     }
