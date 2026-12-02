@@ -1,25 +1,46 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="navy_950">#090F1F</color>
+    <color name="bg_surface">#F3F5FA</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="bg_elevated">#EEF2F7</color>
+    <color name="border_subtle">#E2E8F0</color>
+
+    <color name="text_primary">#0B1120</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="royal_blue">#4F46E5</color>
+    <color name="royal_blue_dark">#3730A3</color>
+    <color name="indigo_light">#EEF2FF</color>
+    <color name="sky_light">#E0E7FF</color>
+
+    <color name="emerald">#059669</color>
+    <color name="emerald_light">#ECFDF5</color>
+    <color name="crimson">#DC2626</color>
+    <color name="crimson_dark">#B91C1C</color>
+    <color name="crimson_light">#FEF2F2</color>
+    <color name="amber">#D97706</color>
+    <color name="amber_light">#FFFBEB</color>
+
+    <!-- Subject Jewel Accents (Light) -->
+    <color name="subj_indigo">#4F46E5</color>
+    <color name="subj_indigo_bg">#EEF2FF</color>
+    <color name="subj_cyan">#0284C7</color>
+    <color name="subj_cyan_bg">#E0F2FE</color>
+    <color name="subj_emerald">#059669</color>
+    <color name="subj_emerald_bg">#D1FAE5</color>
+    <color name="subj_amber">#D97706</color>
+    <color name="subj_amber_bg">#FEF3C7</color>
+    <color name="subj_rose">#E11D48</color>
+    <color name="subj_rose_bg">#FFE4E6</color>
+
+    <color name="hero_grad_start">#312E81</color>
+    <color name="hero_grad_end">#1E1B4B</color>
+    <color name="hero_stroke">#4338CA</color>
+
+    <color name="navy_950">#090D16</color>
     <color name="navy_900">#0F172A</color>
     <color name="navy_800">#1E293B</color>
     <color name="navy_700">#334155</color>
-    <color name="royal_blue">#2563EB</color>
-    <color name="royal_blue_dark">#1E3A8A</color>
-    <color name="sky_light">#DBEAFE</color>
-    <color name="crimson">#DC143C</color>
-    <color name="crimson_dark">#BE123C</color>
-    <color name="crimson_light">#FEE2E2</color>
-    <color name="emerald">#059669</color>
-    <color name="emerald_light">#D1FAE5</color>
-    <color name="amber">#D97706</color>
-    <color name="amber_light">#FEF3C7</color>
-    <color name="indigo_light">#EEF2FF</color>
-    <color name="bg_surface">#F1F5F9</color>
-    <color name="card_white">#FFFFFF</color>
-    <color name="border_subtle">#E2E8F0</color>
-    <color name="text_primary">#0F172A</color>
-    <color name="text_secondary">#475569</color>
-    <color name="text_muted">#64748B</color>
     <color name="white">#FFFFFF</color>
 </resources>

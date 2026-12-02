@@ -20,10 +20,11 @@ public class ResultActivity extends AppCompatActivity {
     private List<McqQuestion> questions;
     private int[] choices;
     private LinearLayout reviewContainer;
-    private int currentFilter = 0; // 0 = All, 1 = Wrong, 2 = Skipped, 3 = Correct
+    private int currentFilter = 0;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        np.com.loksewa.technician.data.ThemePrefs.applySavedTheme(this);
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_result);
 
@@ -71,20 +72,22 @@ public class ResultActivity extends AppCompatActivity {
         TextView tvSkipped = findViewById(R.id.tvCountSkipped);
         reviewContainer = findViewById(R.id.containerReviewItems);
 
-        tvPassBadge.setText(passed ? "✓ PASSED · उत्तीर्ण" : "NEEDS PRACTICE · अनुत्तीर्ण");
-        tvPassBadge.setBackgroundResource(passed ? R.drawable.bg_pill_emerald_solid : R.drawable.bg_pill_crimson_solid);
+        tvPassBadge.setText(passed ? "Passed" : "Needs Practice");
+        tvPassBadge.setBackgroundResource(passed ? R.drawable.bg_pill_emerald : R.drawable.bg_pill_crimson);
+        tvPassBadge.setTextColor(getColor(passed ? R.color.emerald : R.color.crimson));
 
         tvFinalScore.setText(String.format(Locale.US, "%.2f / %.0f", netMarks, maxMarks));
         tvScoreSubtext.setText(String.format(
                 Locale.US,
-                "%s · Pass Mark: %.1f · PSC -20%% (-0.40) Neg. Marking",
+                "%s · Pass mark %.1f",
                 ExamSessionStore.getSessionTitle(),
                 passThreshold));
 
-        tvCorrect.setText(String.format(Locale.US, "✓ %d Correct\n(+%.1f)", correct, positiveMarks));
-        tvWrong.setText(String.format(Locale.US, "✗ %d Wrong\n(-%.2f)", wrong, negativeMarks));
-        tvSkipped.setText(String.format(Locale.US, "— %d Skipped\n(0.00)", skipped));
+        tvCorrect.setText(String.format(Locale.US, "%d Correct\n+%.1f", correct, positiveMarks));
+        tvWrong.setText(String.format(Locale.US, "%d Wrong\n-%.2f", wrong, negativeMarks));
+        tvSkipped.setText(String.format(Locale.US, "%d Skipped\n0.00", skipped));
 
+        findViewById(R.id.btnBackHomeTop).setOnClickListener(v -> finish());
         findViewById(R.id.btnBackHome).setOnClickListener(v -> finish());
         findViewById(R.id.btnRetakeQuiz).setOnClickListener(v -> {
             ExamSessionStore.resetChoicesForRetake();
@@ -132,41 +135,41 @@ public class ResultActivity extends AppCompatActivity {
             TextView tvCorrectAns = card.findViewById(R.id.tvReviewCorrectAnswer);
             TextView tvExp = card.findViewById(R.id.tvReviewExplanation);
 
-            tvQNum.setText("Q. " + (i + 1));
+            tvQNum.setText("Q" + (i + 1));
             tvSubtopic.setText(q.getSubtopicCode());
             tvQuestion.setText(QuizActivity.cleanDisplayString(q.getQuestion()));
 
             if (isCorrect) {
-                tvVerdictPill.setText("✓ +2.00");
+                tvVerdictPill.setText("+2.00");
                 tvVerdictPill.setBackgroundResource(R.drawable.bg_pill_emerald);
                 tvVerdictPill.setTextColor(getColor(R.color.emerald));
                 tvUserAns.setVisibility(View.GONE);
             } else if (isSkipped) {
-                tvVerdictPill.setText("Skipped · 0.00");
+                tvVerdictPill.setText("Skipped");
                 tvVerdictPill.setBackgroundResource(R.drawable.bg_pill_amber);
                 tvVerdictPill.setTextColor(getColor(R.color.amber));
                 tvUserAns.setVisibility(View.VISIBLE);
-                tvUserAns.setBackgroundResource(R.drawable.bg_code_box);
+                tvUserAns.setBackgroundResource(R.drawable.bg_search_clean);
                 tvUserAns.setTextColor(getColor(R.color.text_muted));
-                tvUserAns.setText("— Not Answered (0.00 Marks)");
+                tvUserAns.setText("Not answered");
             } else {
-                tvVerdictPill.setText("✗ -0.40");
+                tvVerdictPill.setText("-0.40");
                 tvVerdictPill.setBackgroundResource(R.drawable.bg_pill_crimson);
                 tvVerdictPill.setTextColor(getColor(R.color.crimson));
                 tvUserAns.setVisibility(View.VISIBLE);
                 tvUserAns.setBackgroundResource(R.drawable.bg_option_wrong);
                 tvUserAns.setTextColor(getColor(R.color.crimson_dark));
                 char uLet = (char) ('A' + userChoice);
-                tvUserAns.setText("✗ Your Pick: " + uLet + ".  " + QuizActivity.cleanDisplayString(q.getOptions()[userChoice]));
+                tvUserAns.setText("Your answer: " + uLet + ". " + QuizActivity.cleanDisplayString(q.getOptions()[userChoice]));
             }
 
-            tvCorrectAns.setText("✓ Correct Answer: " + q.getCorrectLetter() + ".  "
+            tvCorrectAns.setText("Correct: " + q.getCorrectLetter() + ". "
                     + QuizActivity.cleanDisplayString(q.getOptions()[q.getCorrectIndex()]));
 
             String exp = q.getExplanation();
             if (exp != null && !exp.trim().isEmpty()) {
                 tvExp.setVisibility(View.VISIBLE);
-                tvExp.setText("💡 " + exp.trim());
+                tvExp.setText(exp.trim());
             } else {
                 tvExp.setVisibility(View.GONE);
             }

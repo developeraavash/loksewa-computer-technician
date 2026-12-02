@@ -46,6 +46,7 @@ public class LoginActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        np.com.loksewa.technician.data.ThemePrefs.applySavedTheme(this);
         super.onCreate(savedInstanceState);
         authClient = new SupabaseAuthClient(this);
 
@@ -106,19 +107,19 @@ public class LoginActivity extends AppCompatActivity {
         layoutOtpVerify.setVisibility(View.GONE);
 
         if (signUp) {
-            tabSignUp.setBackgroundColor(getColor(R.color.card_white));
-            tabSignUp.setTextColor(getColor(R.color.royal_blue));
+            tabSignUp.setBackgroundResource(R.drawable.bg_segmented_active);
+            tabSignUp.setTextColor(getColor(R.color.white));
             tabSignIn.setBackgroundResource(0);
             tabSignIn.setTextColor(getColor(R.color.text_muted));
             tilFullName.setVisibility(View.VISIBLE);
-            btnPrimaryAuth.setText("Create Account with Email");
+            btnPrimaryAuth.setText("Create Account");
         } else {
-            tabSignIn.setBackgroundColor(getColor(R.color.card_white));
-            tabSignIn.setTextColor(getColor(R.color.royal_blue));
+            tabSignIn.setBackgroundResource(R.drawable.bg_segmented_active);
+            tabSignIn.setTextColor(getColor(R.color.white));
             tabSignUp.setBackgroundResource(0);
             tabSignUp.setTextColor(getColor(R.color.text_muted));
             tilFullName.setVisibility(View.GONE);
-            btnPrimaryAuth.setText("Sign In with Email");
+            btnPrimaryAuth.setText("Sign In");
         }
     }
 

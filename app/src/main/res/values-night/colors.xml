@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_surface">#090D16</color>
+    <color name="card_white">#111827</color>
+    <color name="bg_elevated">#1A2334</color>
+    <color name="border_subtle">#1F2B3E</color>
+
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="royal_blue">#6366F1</color>
+    <color name="royal_blue_dark">#818CF8</color>
+    <color name="indigo_light">#1E1B4B</color>
+    <color name="sky_light">#1E293B</color>
+
+    <color name="emerald">#34D399</color>
+    <color name="emerald_light">#082F26</color>
+    <color name="crimson">#F87171</color>
+    <color name="crimson_dark">#FCA5A5</color>
+    <color name="crimson_light">#32141A</color>
+    <color name="amber">#FBBF24</color>
+    <color name="amber_light">#31220B</color>
+
+    <!-- Subject Jewel Accents (Obsidian Dark) -->
+    <color name="subj_indigo">#818CF8</color>
+    <color name="subj_indigo_bg">#1E1F47</color>
+    <color name="subj_cyan">#38BDF8</color>
+    <color name="subj_cyan_bg">#0F2942</color>
+    <color name="subj_emerald">#34D399</color>
+    <color name="subj_emerald_bg">#0B2E26</color>
+    <color name="subj_amber">#FBBF24</color>
+    <color name="subj_amber_bg">#31230E</color>
+    <color name="subj_rose">#FB7185</color>
+    <color name="subj_rose_bg">#351523</color>
+
+    <color name="hero_grad_start">#272469</color>
+    <color name="hero_grad_end">#13172E</color>
+    <color name="hero_stroke">#3730A3</color>
+
+    <color name="navy_950">#090D16</color>
+    <color name="navy_900">#0F172A</color>
+    <color name="navy_800">#1E293B</color>
+    <color name="navy_700">#334155</color>
+    <color name="white">#FFFFFF</color>
+</resources>

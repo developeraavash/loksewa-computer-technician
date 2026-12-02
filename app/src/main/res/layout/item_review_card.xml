@@ -5,8 +5,8 @@
     android:layout_height="wrap_content"
     android:layout_marginTop="10dp"
     app:cardBackgroundColor="@color/card_white"
-    app:cardCornerRadius="16dp"
-    app:cardElevation="1dp"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="0dp"
     app:strokeColor="@color/border_subtle"
     app:strokeWidth="1dp">
 
@@ -16,7 +16,6 @@
         android:orientation="vertical"
         android:padding="16dp">
 
-        <!-- Header Row -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -27,14 +26,9 @@
                 android:id="@+id/tvReviewQNum"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:background="@drawable/bg_badge_pill"
-                android:paddingStart="9dp"
-                android:paddingTop="3dp"
-                android:paddingEnd="9dp"
-                android:paddingBottom="3dp"
-                android:text="Q. 1"
-                android:textColor="@color/royal_blue_dark"
-                android:textSize="11sp"
+                android:text="Q1"
+                android:textColor="@color/royal_blue"
+                android:textSize="12sp"
                 android:textStyle="bold" />
 
             <TextView
@@ -46,39 +40,36 @@
                 android:layout_weight="1"
                 android:ellipsize="end"
                 android:maxLines="1"
-                android:text="1.3 EBCDIC"
+                android:text="1.3 ASCII"
                 android:textColor="@color/text_muted"
-                android:textSize="11.5sp"
-                android:textStyle="bold" />
+                android:textSize="12sp" />
 
             <TextView
                 android:id="@+id/tvReviewVerdictPill"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:background="@drawable/bg_pill_emerald"
-                android:paddingStart="10dp"
-                android:paddingTop="3dp"
-                android:paddingEnd="10dp"
-                android:paddingBottom="3dp"
-                android:text="✓ +2.00"
+                android:paddingStart="8dp"
+                android:paddingTop="2dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="2dp"
+                android:text="+2.00"
                 android:textColor="@color/emerald"
                 android:textSize="11sp"
                 android:textStyle="bold" />
         </LinearLayout>
 
-        <!-- Question Text -->
         <TextView
             android:id="@+id/tvReviewQuestion"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
+            android:layout_marginTop="8dp"
             android:lineSpacingExtra="4dp"
             android:text="Question text?"
             android:textColor="@color/text_primary"
             android:textSize="14.5sp"
             android:textStyle="bold" />
 
-        <!-- User Wrong / Skipped Box -->
         <TextView
             android:id="@+id/tvReviewUserAnswer"
             android:layout_width="match_parent"
@@ -89,12 +80,10 @@
             android:paddingTop="8dp"
             android:paddingEnd="12dp"
             android:paddingBottom="8dp"
-            android:text="✗ Your Pick: B. Option"
+            android:text="Your answer: B"
             android:textColor="@color/crimson_dark"
-            android:textSize="13sp"
-            android:textStyle="bold" />
+            android:textSize="13sp" />
 
-        <!-- Correct Answer Box -->
         <TextView
             android:id="@+id/tvReviewCorrectAnswer"
             android:layout_width="match_parent"
@@ -105,23 +94,19 @@
             android:paddingTop="8dp"
             android:paddingEnd="12dp"
             android:paddingBottom="8dp"
-            android:text="✓ Correct Answer: C. Option"
+            android:text="Correct answer: C"
             android:textColor="@color/emerald"
             android:textSize="13sp"
             android:textStyle="bold" />
 
-        <!-- Explanation Box -->
         <TextView
             android:id="@+id/tvReviewExplanation"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="10dp"
-            android:background="@drawable/bg_code_box"
             android:lineSpacingExtra="3dp"
-            android:padding="11dp"
-            android:text="💡 Explanation..."
+            android:text="Explanation..."
             android:textColor="@color/text_secondary"
-            android:textSize="12.5sp" />
-
+            android:textSize="13sp" />
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

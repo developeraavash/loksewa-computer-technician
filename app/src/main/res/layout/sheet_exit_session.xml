@@ -8,38 +8,23 @@
     android:paddingStart="22dp"
     android:paddingTop="12dp"
     android:paddingEnd="22dp"
-    android:paddingBottom="24dp">
+    android:paddingBottom="22dp">
 
-    <!-- Drag Handle -->
+    <!-- Subtle Drag Handle -->
     <View
-        android:layout_width="42dp"
+        android:layout_width="36dp"
         android:layout_height="4dp"
         android:layout_gravity="center_horizontal"
         android:background="#CBD5E1" />
 
     <TextView
-        android:id="@+id/tvSheetBadge"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:background="@drawable/bg_badge_pill"
-        android:paddingStart="10dp"
-        android:paddingTop="4dp"
-        android:paddingEnd="10dp"
-        android:paddingBottom="4dp"
-        android:text="SESSION SUMMARY"
-        android:textColor="@color/royal_blue_dark"
-        android:textSize="10.5sp"
-        android:textStyle="bold" />
-
-    <TextView
         android:id="@+id/tvSheetTitle"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
-        android:text="Wrap up this practice session?"
+        android:layout_marginTop="18dp"
+        android:text="End Practice Session?"
         android:textColor="@color/text_primary"
-        android:textSize="19sp"
+        android:textSize="18.5sp"
         android:textStyle="bold" />
 
     <TextView
@@ -48,34 +33,35 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="4dp"
         android:lineSpacingExtra="2dp"
-        android:text="Your progress and mastery stats are automatically saved."
+        android:text="Your answered questions are already saved to your progress."
         android:textColor="@color/text_secondary"
-        android:textSize="13sp" />
+        android:textSize="13.5sp" />
 
-    <!-- 3 Live Stat Tiles -->
+    <!-- Clean 3-Stat Strip -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
+        android:background="@drawable/bg_search_clean"
         android:baselineAligned="false"
-        android:orientation="horizontal">
+        android:orientation="horizontal"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp">
 
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:background="@drawable/bg_code_box"
             android:gravity="center"
-            android:orientation="vertical"
-            android:padding="12dp">
+            android:orientation="vertical">
 
             <TextView
                 android:id="@+id/tvSheetStat1Value"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="0"
-                android:textColor="@color/royal_blue"
-                android:textSize="18sp"
+                android:textColor="@color/text_primary"
+                android:textSize="17sp"
                 android:textStyle="bold" />
 
             <TextView
@@ -83,21 +69,17 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:text="Answered"
+                android:text="Attempted"
                 android:textColor="@color/text_muted"
-                android:textSize="11sp" />
+                android:textSize="11.5sp" />
         </LinearLayout>
-
-        <View android:layout_width="8dp" android:layout_height="1dp" />
 
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:background="@drawable/bg_code_box"
             android:gravity="center"
-            android:orientation="vertical"
-            android:padding="12dp">
+            android:orientation="vertical">
 
             <TextView
                 android:id="@+id/tvSheetStat2Value"
@@ -105,7 +87,7 @@
                 android:layout_height="wrap_content"
                 android:text="0"
                 android:textColor="@color/emerald"
-                android:textSize="18sp"
+                android:textSize="17sp"
                 android:textStyle="bold" />
 
             <TextView
@@ -115,19 +97,15 @@
                 android:layout_marginTop="2dp"
                 android:text="Correct"
                 android:textColor="@color/text_muted"
-                android:textSize="11sp" />
+                android:textSize="11.5sp" />
         </LinearLayout>
-
-        <View android:layout_width="8dp" android:layout_height="1dp" />
 
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:background="@drawable/bg_code_box"
             android:gravity="center"
-            android:orientation="vertical"
-            android:padding="12dp">
+            android:orientation="vertical">
 
             <TextView
                 android:id="@+id/tvSheetStat3Value"
@@ -135,7 +113,7 @@
                 android:layout_height="wrap_content"
                 android:text="0"
                 android:textColor="@color/text_secondary"
-                android:textSize="18sp"
+                android:textSize="17sp"
                 android:textStyle="bold" />
 
             <TextView
@@ -145,49 +123,51 @@
                 android:layout_marginTop="2dp"
                 android:text="Remaining"
                 android:textColor="@color/text_muted"
-                android:textSize="11sp" />
+                android:textSize="11.5sp" />
         </LinearLayout>
     </LinearLayout>
 
-    <!-- Primary Action: Finish & View Scorecard -->
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnSheetFinishScore"
         android:layout_width="match_parent"
-        android:layout_height="50dp"
+        android:layout_height="48dp"
         android:layout_marginTop="18dp"
-        android:text="Finish &amp; View Scorecard"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="View Summary"
         android:textAllCaps="false"
         android:textSize="14.5sp"
         android:textStyle="bold"
         app:backgroundTint="@color/royal_blue"
-        app:cornerRadius="14dp" />
+        app:cornerRadius="12dp" />
 
-    <!-- Secondary Action: Save & Back to Dashboard -->
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnSheetExitDashboard"
         style="@style/Widget.MaterialComponents.Button.OutlinedButton"
         android:layout_width="match_parent"
-        android:layout_height="48dp"
+        android:layout_height="46dp"
         android:layout_marginTop="8dp"
-        android:text="Save &amp; Return to Dashboard"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="Exit to Chapters"
         android:textAllCaps="false"
         android:textColor="@color/text_primary"
         android:textSize="14sp"
         android:textStyle="bold"
-        app:cornerRadius="14dp"
+        app:cornerRadius="12dp"
         app:strokeColor="@color/border_subtle" />
 
-    <!-- Tertiary Action: Stay / Continue -->
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnSheetStay"
         style="@style/Widget.MaterialComponents.Button.TextButton"
         android:layout_width="match_parent"
-        android:layout_height="44dp"
+        android:layout_height="42dp"
         android:layout_marginTop="4dp"
-        android:text="Continue Session"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="Continue"
         android:textAllCaps="false"
         android:textColor="@color/text_muted"
         android:textSize="13.5sp"
         android:textStyle="bold" />
-
 </LinearLayout>
