@@ -1,18 +1,23 @@
 package np.com.loksewa.technician.ui;
 
 import android.content.Intent;
+import android.graphics.Color;
 import android.graphics.Typeface;
+import android.graphics.drawable.ColorDrawable;
 import android.os.Bundle;
 import android.os.CountDownTimer;
 import android.view.Gravity;
+import android.view.LayoutInflater;
 import android.view.View;
+import android.widget.GridLayout;
 import android.widget.HorizontalScrollView;
 import android.widget.LinearLayout;
 import android.widget.ProgressBar;
 import android.widget.ScrollView;
 import android.widget.TextView;
-import androidx.appcompat.app.AlertDialog;
+import androidx.activity.OnBackPressedCallback;
 import androidx.appcompat.app.AppCompatActivity;
+import com.google.android.material.bottomsheet.BottomSheetDialog;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.card.MaterialCardView;
 import java.util.List;
@@ -124,8 +129,17 @@ public class QuizActivity extends AppCompatActivity {
 
         tvHeaderTitle.setText(ExamSessionStore.getSessionTitle());
 
-        findViewById(R.id.btnBackQuiz).setOnClickListener(v -> confirmExit());
-        findViewById(R.id.btnPalette).setOnClickListener(v -> showQuestionPalette());
+        TextView btnBack = findViewById(R.id.btnBackQuiz);
+        btnBack.setText(isMockExam ? "← Exit" : "← Back");
+        btnBack.setOnClickListener(v -> handleExitRequest());
+        findViewById(R.id.btnPalette).setOnClickListener(v -> showQuestionGridSheet());
+
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override
+            public void handleOnBackPressed() {
+                handleExitRequest();
+            }
+        });
 
         for (int i = 0; i < 4; i++) {
             final int choiceIdx = i;
@@ -159,7 +173,7 @@ public class QuizActivity extends AppCompatActivity {
                 svQuizContent.scrollTo(0, 0);
                 renderCurrentQuestion();
             } else {
-                confirmSubmitExam();
+                showSessionEndSheet(true);
             }
         });
 
@@ -238,10 +252,7 @@ public class QuizActivity extends AppCompatActivity {
 
     private void updateLiveHeaderStats() {
         if (isMockExam) {
-            int answered = 0;
-            for (int c : userChoices) {
-                if (c != -1) answered++;
-            }
+            int answered = countAnswered();
             tvLiveSessionStats.setText("Answered " + answered + "/" + questions.size() + " · -20% Neg. Marking");
         } else {
             int right = 0;
@@ -257,6 +268,14 @@ public class QuizActivity extends AppCompatActivity {
             }
             tvLiveSessionStats.setText("✓ " + right + " Correct   ·   ✗ " + wrong + " Wrong");
         }
+    }
+
+    private int countAnswered() {
+        int answered = 0;
+        for (int c : userChoices) {
+            if (c != -1) answered++;
+        }
+        return answered;
     }
 
     private void startCountdownTimer() {
@@ -403,10 +422,6 @@ public class QuizActivity extends AppCompatActivity {
         optionTexts[i].setTypeface(null, Typeface.NORMAL);
     }
 
-    /**
-     * Formats fill-in-the-blank underscores cleanly and separates multi-line SQL/code queries
-     * into the dedicated monospace code block for crisp readability.
-     */
     private void bindFormattedQuestionStem(String rawQuestion) {
         String cleaned = cleanDisplayString(rawQuestion);
         if (cleaned.contains("\n")) {
@@ -452,54 +467,162 @@ public class QuizActivity extends AppCompatActivity {
         return text.replaceAll("_{4,}", "______").trim();
     }
 
-    private void showQuestionPalette() {
-        String[] labels = new String[questions.size()];
+    /**
+     * Smooth, non-intrusive exit behavior:
+     * - In Practice Mode with 0 answers: exits straight back to Dashboard immediately.
+     * - Otherwise: opens a modern rounded Bottom Sheet with live stats & 1-tap actions.
+     */
+    private void handleExitRequest() {
+        int answered = countAnswered();
+        if (!isMockExam && answered == 0) {
+            finish();
+            return;
+        }
+        showSessionEndSheet(false);
+    }
+
+    private void showSessionEndSheet(boolean fromFinishButton) {
+        BottomSheetDialog sheet = new BottomSheetDialog(this);
+        View view = LayoutInflater.from(this).inflate(R.layout.sheet_exit_session, null);
+        sheet.setContentView(view);
+        if (sheet.getWindow() != null) {
+            sheet.getWindow().findViewById(com.google.android.material.R.id.design_bottom_sheet)
+                    .setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
+        }
+
+        int total = questions.size();
+        int answered = countAnswered();
+        int remaining = total - answered;
+
+        TextView tvBadge = view.findViewById(R.id.tvSheetBadge);
+        TextView tvTitle = view.findViewById(R.id.tvSheetTitle);
+        TextView tvSub = view.findViewById(R.id.tvSheetSubtitle);
+        TextView tvS1Val = view.findViewById(R.id.tvSheetStat1Value);
+        TextView tvS1Lbl = view.findViewById(R.id.tvSheetStat1Label);
+        TextView tvS2Val = view.findViewById(R.id.tvSheetStat2Value);
+        TextView tvS2Lbl = view.findViewById(R.id.tvSheetStat2Label);
+        TextView tvS3Val = view.findViewById(R.id.tvSheetStat3Value);
+        TextView tvS3Lbl = view.findViewById(R.id.tvSheetStat3Label);
+
+        MaterialButton btnFinish = view.findViewById(R.id.btnSheetFinishScore);
+        MaterialButton btnDashboard = view.findViewById(R.id.btnSheetExitDashboard);
+        MaterialButton btnStay = view.findViewById(R.id.btnSheetStay);
+
+        if (isMockExam) {
+            tvBadge.setText(fromFinishButton ? "SUBMIT PAPER I MOCK" : "PAUSE / EXIT MOCK EXAM");
+            tvTitle.setText(fromFinishButton ? "Ready to submit your Mock Paper?" : "Leave active Mock Exam?");
+            tvSub.setText("PSC scoring applies +2.00 per right answer, -0.40 per wrong, and 0.00 for unanswered.");
+            tvS1Val.setText(String.valueOf(answered));
+            tvS1Lbl.setText("Answered");
+            tvS2Val.setText(String.valueOf(remaining));
+            tvS2Val.setTextColor(getColor(R.color.amber));
+            tvS2Lbl.setText("Unanswered");
+            tvS3Val.setText(tvTimer.getText().toString().replace("⏱ ", ""));
+            tvS3Lbl.setText("Time Left");
+
+            btnFinish.setText("Submit & View Official Score");
+            btnDashboard.setText("Discard & Return to Dashboard");
+            btnDashboard.setVisibility(fromFinishButton ? View.GONE : View.VISIBLE);
+            btnStay.setText("Keep Solving Exam");
+        } else {
+            int correct = 0;
+            for (int i = 0; i < total; i++) {
+                if (practiceLocked[i] && userChoices[i] == questions.get(i).getCorrectIndex()) {
+                    correct++;
+                }
+            }
+            tvBadge.setText("PRACTICE PROGRESS SAVED");
+            tvTitle.setText(fromFinishButton ? "Complete Practice Set?" : "Wrap up practice for now?");
+            tvSub.setText("Every answered question is already saved to your unit mastery & mistake bank.");
+            tvS1Val.setText(String.valueOf(answered));
+            tvS1Lbl.setText("Attempted");
+            tvS2Val.setText(String.valueOf(correct));
+            tvS2Lbl.setText("Correct");
+            tvS3Val.setText(String.valueOf(remaining));
+            tvS3Lbl.setText("Remaining");
+
+            btnFinish.setText("View Session Scorecard");
+            btnDashboard.setText("Return to Dashboard");
+            btnStay.setText("Continue Practicing");
+        }
+
+        btnFinish.setOnClickListener(v -> {
+            sheet.dismiss();
+            finishAndOpenResults();
+        });
+        btnDashboard.setOnClickListener(v -> {
+            sheet.dismiss();
+            if (examTimer != null) examTimer.cancel();
+            finish();
+        });
+        btnStay.setOnClickListener(v -> sheet.dismiss());
+
+        sheet.show();
+    }
+
+    private void showQuestionGridSheet() {
+        BottomSheetDialog sheet = new BottomSheetDialog(this);
+        View view = LayoutInflater.from(this).inflate(R.layout.sheet_question_grid, null);
+        sheet.setContentView(view);
+        if (sheet.getWindow() != null) {
+            sheet.getWindow().findViewById(com.google.android.material.R.id.design_bottom_sheet)
+                    .setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
+        }
+
+        TextView tvSummary = view.findViewById(R.id.tvGridSummary);
+        GridLayout grid = view.findViewById(R.id.gridQuestions);
+        MaterialButton btnSubmit = view.findViewById(R.id.btnGridSubmit);
+
+        tvSummary.setText(countAnswered() + " / " + questions.size() + " Answered");
+
+        float d = getResources().getDisplayMetrics().density;
+        int cellHeight = Math.round(44 * d);
+        int margin = Math.round(5 * d);
+
         for (int i = 0; i < questions.size(); i++) {
-            String status;
-            if (userChoices[i] == -1) {
-                status = "Unanswered";
+            final int idx = i;
+            TextView tile = new TextView(this);
+            GridLayout.LayoutParams params = new GridLayout.LayoutParams();
+            params.width = 0;
+            params.height = cellHeight;
+            params.columnSpec = GridLayout.spec(GridLayout.UNDEFINED, 1f);
+            params.setMargins(margin, margin, margin, margin);
+            tile.setLayoutParams(params);
+            tile.setGravity(Gravity.CENTER);
+            tile.setText(String.valueOf(i + 1));
+            tile.setTextSize(13f);
+            tile.setTypeface(null, Typeface.BOLD);
+
+            if (i == currentIndex) {
+                tile.setBackgroundResource(R.drawable.bg_letter_selected);
+                tile.setTextColor(getColor(R.color.white));
+            } else if (!isMockExam && practiceLocked[i]) {
+                boolean right = userChoices[i] == questions.get(i).getCorrectIndex();
+                tile.setBackgroundResource(right ? R.drawable.bg_letter_correct : R.drawable.bg_letter_wrong);
+                tile.setTextColor(getColor(R.color.white));
+            } else if (userChoices[i] != -1) {
+                tile.setBackgroundResource(R.drawable.bg_badge_pill);
+                tile.setTextColor(getColor(R.color.royal_blue_dark));
             } else {
-                char letter = (char) ('A' + userChoices[i]);
-                status = "Option " + letter;
+                tile.setBackgroundResource(R.drawable.bg_letter_default);
+                tile.setTextColor(getColor(R.color.text_primary));
             }
-            labels[i] = "Q." + (i + 1) + "  ·  " + questions.get(i).getSubtopicCode() + "  [" + status + "]";
+
+            tile.setOnClickListener(v -> {
+                sheet.dismiss();
+                currentIndex = idx;
+                svQuizContent.scrollTo(0, 0);
+                renderCurrentQuestion();
+            });
+            grid.addView(tile);
         }
 
-        new AlertDialog.Builder(this)
-                .setTitle("Question Navigator (" + questions.size() + " MCQs)")
-                .setItems(labels, (d, which) -> {
-                    currentIndex = which;
-                    svQuizContent.scrollTo(0, 0);
-                    renderCurrentQuestion();
-                })
-                .setPositiveButton("Finish & Submit", (d, w) -> confirmSubmitExam())
-                .setNegativeButton("Close", null)
-                .show();
-    }
+        btnSubmit.setOnClickListener(v -> {
+            sheet.dismiss();
+            showSessionEndSheet(true);
+        });
 
-    private void confirmSubmitExam() {
-        int unanswered = 0;
-        for (int choice : userChoices) {
-            if (choice == -1) {
-                unanswered++;
-            }
-        }
-        new AlertDialog.Builder(this)
-                .setTitle("Submit & View Scorecard?")
-                .setMessage("Answered: " + (questions.size() - unanswered) + " / " + questions.size()
-                        + "\nUnanswered (0 marks): " + unanswered)
-                .setPositiveButton("Submit Paper", (d, w) -> finishAndOpenResults())
-                .setNegativeButton("Keep Practicing", null)
-                .show();
-    }
-
-    private void confirmExit() {
-        new AlertDialog.Builder(this)
-                .setTitle("Leave Session?")
-                .setMessage("Return to the syllabus dashboard?")
-                .setPositiveButton("Exit", (d, w) -> finish())
-                .setNegativeButton("Stay", null)
-                .show();
+        sheet.show();
     }
 
     private void finishAndOpenResults() {
