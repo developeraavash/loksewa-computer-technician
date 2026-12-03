@@ -194,7 +194,7 @@
                             android:gravity="center"
                             android:paddingStart="16dp"
                             android:paddingEnd="16dp"
-                            android:text="Active Units (11)"
+                            android:text="Active Units (14)"
                             android:textColor="@color/white"
                             android:textSize="12.5sp"
                             android:textStyle="bold" />
@@ -938,7 +938,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="2dp"
-                                android:text="1,509 verified Sanfoundry questions"
+                                android:text="5,000+ verified LokSewa syllabus questions"
                                 android:textColor="@color/text_secondary"
                                 android:textSize="12.5sp" />
                         </LinearLayout>

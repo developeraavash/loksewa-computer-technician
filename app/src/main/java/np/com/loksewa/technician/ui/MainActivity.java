@@ -325,7 +325,7 @@ public class MainActivity extends AppCompatActivity {
         tvSyncStatusTitle.setText(supabaseClient.isConfigured()
                 ? "Cloud Question Sync · Live"
                 : "Cloud Question Sync");
-        tvStatQuestions.setText(formattedTotal + " verified Sanfoundry questions");
+        tvStatQuestions.setText(formattedTotal + " verified LokSewa syllabus questions");
         tvStatAccuracy.setText(accuracy + "%");
 
         float bestMock = progressRepository.getBestMockScore();
@@ -488,7 +488,19 @@ public class MainActivity extends AppCompatActivity {
         LayoutInflater inflater = LayoutInflater.from(this);
         Set<String> masteredIds = progressRepository.getMastered();
 
-        for (SyllabusUnit unit : questionRepository.getSyllabusUnits()) {
+        List<SyllabusUnit> allUnits = questionRepository.getSyllabusUnits();
+        int activeUnitCount = 0;
+        for (SyllabusUnit u : allUnits) {
+            if (!questionRepository.getQuestionsByUnit(u.getId()).isEmpty()) {
+                activeUnitCount++;
+            }
+        }
+        if (filterPills != null && filterPills.length >= 2) {
+            filterPills[0].setText("Full Syllabus (" + allUnits.size() + ")");
+            filterPills[1].setText("Active Units (" + activeUnitCount + ")");
+        }
+
+        for (SyllabusUnit unit : allUnits) {
             List<McqQuestion> unitQuestions = questionRepository.getQuestionsByUnit(unit.getId());
             if (!matchesCategoryAndSearch(unit, unitQuestions)) {
                 continue;
